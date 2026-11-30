@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Best Trail Shoes of 2026 | 9to5 Runners</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root {
+      --black:#050505;
+      --charcoal:#151515;
+      --white:#fffaf0;
+      --blue:#2878d9;
+      --muted:#b8b8b8;
+      --card:#101010;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body {
+      background:var(--black);
+      color:var(--white);
+      font-family:"Oswald", Arial, sans-serif;
+      font-weight:700;
+    }
+    a { color:inherit; }
+    .display {
+      font-family:"Bowlby One SC", Impact, sans-serif;
+      text-transform:uppercase;
+      letter-spacing:.5px;
+      line-height:.9;
+    }
+    .site-header {
+      height:86px;
+      background:#232323;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      position:sticky;
+      top:0;
+      z-index:20;
+      box-shadow:0 8px 22px rgba(0,0,0,.35);
+    }
+    .nav {
+      position:absolute;
+      left:34px;
+      top:33px;
+      display:flex;
+      gap:38px;
+      font-family:"Bowlby One SC", Impact, sans-serif;
+      font-size:15px;
+      text-transform:uppercase;
+    }
+    .nav a {
+      text-decoration:underline;
+      text-underline-offset:3px;
+      text-decoration-thickness:2px;
+    }
+    .site-logo {
+      width:138px;
+      height:76px;
+      object-fit:contain;
+    }
+    .hero{
+  min-height:560px;
+  background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35),rgba(0,0,0,.08)),url("images/asset-9c81e0327d710b5a.jpg");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:flex-end;
+}
+    .hero::after {
+      content:"";
+      position:absolute;
+      inset:auto 0 0 0;
+      height:150px;
+      background:linear-gradient(to bottom, transparent, var(--black));
+    }
+    .hero-inner {
+      position:relative;
+      z-index:2;
+      max-width:1100px;
+      width:100%;
+      margin:0 auto;
+      padding:0 34px 58px;
+    }
+    .badge {
+      display:block;
+      background:none;
+      color:#ffffff;
+      padding:0;
+      margin-bottom:12px;
+      font-family:"Oswald", Arial, sans-serif;
+      font-size:18px;
+      text-transform:uppercase;
+      letter-spacing:2px;
+    }
+    .hero-title {
+      font-size:clamp(52px, 8vw, 105px);
+      max-width:760px;
+      text-shadow:0 7px 10px rgba(0,0,0,.7);
+      margin-bottom:17px;
+    }
+    .hero-copy {
+      max-width:560px;
+      color:#eee;
+      font-size:22px;
+      line-height:1.25;
+      margin-bottom:25px;
+    }
+    .hero-actions {
+      display:flex;
+      gap:14px;
+      flex-wrap:wrap;
+      align-items:center;
+    }
+    .btn {
+      display:inline-block;
+      background:var(--blue);
+      color:#fff;
+      border-radius:999px;
+      padding:12px 24px 13px;
+      text-decoration:none;
+      line-height:1;
+      font-size:18px;
+      box-shadow:0 3px 0 rgba(0,0,0,.35);
+    }
+    .btn.secondary {
+      background:transparent;
+      border:2px solid rgba(255,255,255,.85);
+      box-shadow:none;
+    }
+    .wrap {
+      max-width:1100px;
+      margin:0 auto;
+      padding:44px 34px;
+    }
+    .section-head {
+      display:flex;
+      justify-content:space-between;
+      align-items:end;
+      gap:24px;
+      margin-bottom:24px;
+    }
+    .section-title {
+      font-size:clamp(38px, 5vw, 62px);
+    }
+    .view-all {
+      color:#fff;
+      font-size:17px;
+      text-decoration:underline;
+      text-underline-offset:3px;
+      white-space:nowrap;
+    }
+    .featured-grid {
+      display:grid;
+      grid-template-columns:1.3fr .7fr;
+      gap:22px;
+    }
+    .lead-card, .side-stack article, .review-card, .video-card, .brand-card {
+      background:var(--card);
+      border:1px solid rgba(255,255,255,.1);
+      overflow:hidden;
+    }
+    .lead-card {
+      min-height:390px;
+      position:relative;
+    }
+    .lead-card img, .review-card img, .video-card img {
+      width:100%;
+      display:block;
+      object-fit:cover;
+    }
+    .lead-card img {
+      height:390px;
+    }
+    .card-overlay {
+      position:absolute;
+      inset:auto 0 0 0;
+      padding:24px;
+      background:linear-gradient(to bottom, transparent, rgba(0,0,0,.92));
+    }
+    .kicker {
+      color:var(--blue);
+      font-size:15px;
+      text-transform:uppercase;
+      letter-spacing:.8px;
+      margin-bottom:7px;
+    }
+    .card-title {
+      font-size:31px;
+      line-height:1;
+      text-transform:uppercase;
+      margin-bottom:10px;
+    }
+    .side-stack {
+      display:grid;
+      gap:22px;
+    }
+    .side-stack article {
+      min-height:184px;
+      padding:22px;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,.1), rgba(0,0,0,.9)),
+        url("images/asset-4de38e04226af557.jpg");
+      background-size:cover;
+      background-position:center;
+    }
+    .side-stack article:nth-child(2) {
+      background:
+        linear-gradient(to bottom, rgba(0,0,0,.1), rgba(0,0,0,.9)),
+        url("images/asset-ac8bcd28b0a36ad1.jpg");
+      background-size:cover;
+      background-position:center;
+    }
+    .reviews-grid, .videos-grid, .brand-grid {
+      display:grid;
+      grid-template-columns:repeat(3, 1fr);
+      gap:22px;
+    }
+    .review-card img {
+      height:250px;
+    }
+    .review-body {
+      padding:16px;
+    }
+    .review-name {
+      font-size:25px;
+      line-height:1;
+      text-transform:uppercase;
+      margin-bottom:8px;
+    }
+    .meta {
+      color:var(--muted);
+      font-size:15px;
+      line-height:1.25;
+    }
+    .videos-grid {
+      grid-template-columns:repeat(4, 1fr);
+    }
+    .video-card {
+      text-align:center;
+    }
+    .video-card img {
+      aspect-ratio:16/9;
+      object-fit:contain;
+      background:#111;
+      padding:12px;
+    }
+    .video-card .btn {
+      margin:16px 0 18px;
+      padding:10px 19px 11px;
+      font-size:16px;
+    }
+    .brand-grid {
+      grid-template-columns:repeat(5, 1fr);
+    }
+    .brand-card {
+      text-align:center;
+      padding:22px 12px;
+      font-family:"Bowlby One SC", Impact, sans-serif;
+      text-decoration:none;
+      text-transform:uppercase;
+      transition:transform .18s ease, border-color .18s ease;
+    }
+    .brand-card:hover {
+      transform:translateY(-3px);
+      border-color:var(--blue);
+    }
+    .footer {
+      border-top:1px solid rgba(255,255,255,.1);
+      text-align:center;
+      padding:36px 20px 42px;
+    }
+    .footer-title {
+      font-size:34px;
+      margin-bottom:14px;
+    }
+    .socials {
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      margin-top:18px;
+    }
+    .socials a {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      width:46px;
+      height:46px;
+      border:1px solid rgba(255,255,255,.25);
+      border-radius:50%;
+      text-decoration:none;
+    }
+    .socials svg { width:26px; height:26px; }
+
+    .youtube-live-note {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.35;
+    }
+    .video-card .channel-label {
+      display:block;
+      padding: 13px 14px 0;
+      color: var(--blue);
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: .7px;
+      text-align:left;
+    }
+    .video-card .video-title {
+      padding: 6px 14px 0;
+      min-height: 56px;
+      color:#fff;
+      font-size:20px;
+      line-height:1.05;
+      text-align:left;
+      text-transform:uppercase;
+    }
+    .video-card .video-date {
+      padding: 8px 14px 0;
+      color: var(--muted);
+      font-size: 14px;
+      text-align:left;
+    }
+    .video-card.loading {
+      min-height: 270px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color: var(--muted);
+      padding: 24px;
+    }
+
+    @media (max-width:850px) {
+      .site-header { height:76px; }
+      .site-logo { width:118px; height:66px; }
+      .nav { left:14px; top:30px; gap:17px; font-size:12px; }
+      .hero { min-height:540px; background-position:center; }
+      .hero-inner, .wrap { padding-left:18px; padding-right:18px; }
+      .featured-grid, .reviews-grid, .videos-grid, .brand-grid {
+        grid-template-columns:1fr;
+      }
+      .brand-grid { gap:12px; }
+      .section-head { align-items:flex-start; flex-direction:column; gap:10px; }
+      .lead-card img { height:330px; }
+    }
+  
+/* Global Search */
+.search-wrap {
+  position: absolute;
+  right: 34px;
+  top: 24px;
+  width: 260px;
+  z-index: 60;
+}
+.search-input {
+  width: 100%;
+  height: 42px;
+  border: 2px solid rgba(255,255,255,.22);
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+  padding: 0 18px;
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 16px;
+  outline: none;
+}
+.search-input::placeholder {
+  color: rgba(255,255,255,.72);
+}
+.search-input:focus {
+  border-color: #2878d9;
+}
+.search-results {
+  display: none;
+  position: absolute;
+  top: 50px;
+  right: 0;
+  width: 330px;
+  max-height: 360px;
+  overflow: auto;
+  background: #101010;
+  border: 1px solid rgba(255,255,255,.16);
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0,0,0,.35);
+  padding: 10px;
+}
+.search-results.active {
+  display: block;
+}
+.search-result {
+  display: block;
+  padding: 12px 13px;
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+}
+.search-result:hover {
+  background: #2878d9;
+}
+.search-result-title {
+  display: block;
+  font-family: "Bowlby One SC", Impact, sans-serif;
+  font-size: 15px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+.search-result-meta {
+  display: block;
+  margin-top: 5px;
+  color: rgba(255,255,255,.72);
+  font-size: 13px;
+}
+.search-empty {
+  padding: 12px 13px;
+  color: rgba(255,255,255,.72);
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .site-header {
+    flex-wrap: wrap;
+    height: auto !important;
+    min-height: 118px;
+    padding-bottom: 10px;
+  }
+  .search-wrap {
+    position: static;
+    width: calc(100% - 28px);
+    margin: 8px auto 10px;
+    order: 3;
+  }
+  .search-results {
+    left: 0;
+    right: auto;
+    width: 100%;
+  }
+}
+
+/* 9to5 Runners Responsive System */
+html { scroll-behavior:smooth; }
+img { max-width:100%; }
+
+@media (max-width:1100px){
+  .site-header{min-height:118px!important;height:auto!important;flex-wrap:wrap;padding:12px 16px 14px;gap:10px;}
+  .nav{position:static!important;order:1;width:100%;justify-content:center;gap:28px!important;font-size:14px!important;}
+  .site-header > a[aria-label*="Home"]{order:0;}
+  .site-logo{width:124px!important;height:70px!important;}
+  .search-wrap{position:static!important;order:2;width:min(520px,100%)!important;margin:0 auto!important;}
+  .search-results{left:0!important;right:auto!important;width:100%!important;}
+  .hero{min-height:440px!important;}
+  .hero-inner,.wrap,.review-shell,.shoe-wrap,.intro,.page-layout{padding-left:22px!important;padding-right:22px!important;}
+  .featured-grid,.reviews-grid,.videos-grid,.brand-grid,.intro-grid,.page-layout,.two-col{grid-template-columns:1fr!important;}
+  .filters{position:static!important;}
+}
+
+@media (max-width:768px){
+  body{overflow-x:hidden;}
+  .nav{gap:18px!important;font-size:12px!important;}
+  .hero{min-height:360px!important;background-position:center!important;}
+  .hero h1,.hero-title{font-size:clamp(42px,12vw,64px)!important;}
+  .hero-copy,.hero-sub{font-size:18px!important;}
+  .section-title,.page-title,.intro h2,.intro-copy h2,.section h2{font-size:34px!important;}
+  .review-shell{padding-top:34px!important;}
+  .intro-copy p,.section p{font-size:16px!important;line-height:1.6!important;}
+  .spec-horizontal{grid-template-columns:repeat(2,1fr)!important;margin:28px 0 12px!important;}
+  .spec-item{min-height:92px!important;padding:18px 10px!important;border-bottom:1px solid #ececec;}
+  .spec-item:nth-child(2n){border-right:none!important;}
+  .spec-item:last-child{grid-column:1/-1;border-bottom:none!important;}
+  .spec-item strong{font-size:20px!important;min-height:auto!important;}
+  .spec-item span{font-size:13px!important;}
+  .photo-block{max-width:100%!important;margin-top:24px!important;}
+  .photo-block img{width:100%!important;height:auto!important;max-height:320px!important;object-fit:contain!important;}
+  .review-row{grid-template-columns:1fr!important;gap:18px!important;}
+  .review-thumb img{height:auto!important;max-height:260px!important;object-fit:contain!important;}
+  .review-content h3,.review-name,.card-title{font-size:26px!important;}
+  .filter-pills{gap:8px!important;}
+  .filter-pills button,.clear-filters,.btn,.read-link,.page-btn{min-height:42px;}
+  .runner-profile-mock{margin:48px auto 28px!important;padding-top:22px!important;}
+  .runner-profile-image-wrap img{border-radius:6px!important;}
+  .youtube-hotspot{left:68%!important;top:37%!important;width:10%!important;height:16%!important;}
+  .instagram-hotspot{left:80%!important;top:36%!important;width:9%!important;height:18%!important;}
+  .footer{padding:28px 16px 34px!important;}
+}
+
+@media (max-width:480px){
+  .site-header{min-height:132px!important;}
+  .nav{gap:14px!important;font-size:11px!important;}
+  .site-logo{width:112px!important;height:62px!important;}
+  .hero{min-height:320px!important;}
+  .hero-inner,.wrap,.review-shell,.shoe-wrap,.intro,.page-layout{padding-left:16px!important;padding-right:16px!important;}
+  .spec-horizontal{grid-template-columns:1fr!important;}
+  .spec-item{border-right:none!important;}
+  .runner-profile-mock{display:none;}
+}
+
+/* Featured Stories heading fix */
+.featured-stories h2,
+.featured-stories .display {
+  line-height: 1.12 !important;
+  padding-bottom: 8px !important;
+  overflow: visible !important;
+}
+.featured-stories {
+  overflow: visible !important;
+}
+
+/* Latest Reviews grid: 3 per row, maximum 9 published reviews */
+#shoes .reviews-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr)) !important;
+}
+#shoes .review-card:nth-child(n+10){
+  display:none !important;
+}
+@media(max-width:900px){
+  #shoes .reviews-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  }
+}
+@media(max-width:640px){
+  #shoes .reviews-grid{
+    grid-template-columns:1fr !important;
+  }
+}
+
+
+/* The 9to5 Picks */
+.picks-section{
+  margin-top:64px;
+}
+.picks-meta{
+  margin:0 0 8px;
+  color:var(--muted);
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.3px;
+  text-transform:uppercase;
+}
+.picks-subtitle{
+  max-width:760px;
+  margin:0 0 18px;
+  color:var(--muted);
+  font-size:17px;
+  line-height:1.55;
+}
+.picks-category{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  text-transform:uppercase;
+  font-size:22px;
+  margin:0 0 20px;
+}
+.picks-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:22px;
+}
+.picks-column{
+  background:var(--card);
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:16px;
+  padding:24px;
+}
+.picks-column h3{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  text-transform:uppercase;
+  font-size:24px;
+  margin:0 0 18px;
+}
+.picks-column ol{
+  list-style:none;
+  margin:0;
+  padding:0;
+  display:grid;
+  gap:12px;
+}
+.picks-column li{
+  display:grid;
+  grid-template-columns:34px 1fr;
+  align-items:center;
+  gap:10px;
+  font-size:16px;
+  line-height:1.35;
+}
+.picks-column .rank{
+  width:30px;
+  height:30px;
+  border-radius:999px;
+  background:var(--blue);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:13px;
+}
+@media(max-width:900px){
+  .picks-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+@media(max-width:1050px){
+  .picks-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+/* Trail Picks */
+.trail-picks-block{
+  margin-top:34px;
+}
+.trail-picks-grid{
+  grid-template-columns:minmax(0,1fr);
+  max-width:calc((100% - 66px) / 4);
+}
+@media(max-width:1050px){
+  .trail-picks-grid{
+    max-width:calc((100% - 22px) / 2);
+  }
+}
+@media(max-width:900px){
+  .trail-picks-grid{
+    max-width:none;
+  }
+}
+
+/* Latest Reviews 3x3 grid */
+#shoes .reviews-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:24px;
+}
+@media(max-width:900px){
+  #shoes .reviews-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+@media(max-width:620px){
+  #shoes .reviews-grid{
+    grid-template-columns:1fr;
+  }
+}
+</style>
+<meta content="9to5 Runners | Suunto Vertical 2 Review" property="og:title"/><meta content="9to5 Runners | Suunto Vertical 2 Review" name="twitter:title"/><meta content="Ryan reviews the Suunto Vertical 2 adventure watch for trail, ultra, and all-mountain use." name="description"/><link href="https://www.9to5runners.com/" rel="canonical"/><meta content="website" property="og:type"/><meta content="Ryan reviews the Suunto Vertical 2 adventure watch for trail, ultra, and all-mountain use." property="og:description"/><meta content="https://www.9to5runners.com/" property="og:url"/><meta content="https://www.9to5runners.com/images/suunto-vertical-2-hero.jpg" property="og:image"/><meta content="summary_large_image" name="twitter:card"/><meta content="Ryan reviews the Suunto Vertical 2 adventure watch for trail, ultra, and all-mountain use." name="twitter:description"/><meta content="https://www.9to5runners.com/images/suunto-vertical-2-hero.jpg" name="twitter:image"/><style> .awards{padding-top:65px}.awards h1{font-size:clamp(42px,7vw,86px);margin:20px 0 30px;line-height:1.02}.awards .eyebrow,.awards .pick,.awards h2 span{color:var(--blue);letter-spacing:1px}.awards .intro{max-width:850px;font:400 17px/1.65 Arial,sans-serif}.awards .intro p{margin-bottom:18px}.award-nav{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 40px}.award-nav a{border:1px solid var(--blue);border-radius:999px;padding:8px 16px;text-decoration:none}.awards section{padding:28px 0 44px;scroll-margin-top:100px}.awards section h2{font-size:clamp(24px,4vw,38px);border-bottom:2px solid var(--blue);padding-bottom:16px;margin-bottom:20px;line-height:1.1}.awards .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.award-card{background:var(--card);border:1px solid rgba(255,255,255,.12);overflow:hidden}.award-card img,.award-card .placeholder{width:100%;aspect-ratio:1.9;object-fit:contain;background:var(--white);display:block}.award-card .placeholder{display:grid;place-items:center;color:#555;font-size:13px}.award-card .copy{padding:16px}.award-card h3{font-size:19px;line-height:1.15;margin:10px 0 14px}.award-card p{font:400 15px/1.6 Arial,sans-serif;margin-bottom:12px}.award-card .pick{font-size:13px;text-transform:uppercase}@media(max-width:850px){.awards .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.awards .cards{grid-template-columns:1fr}}</style><style>article .copy p { display:block; overflow:visible; max-height:none; -webkit-line-clamp:unset; line-height:1.65; margin:0 0 1em; } article .copy {height:auto; max-height:none; overflow:visible;}</style><style>.awards-runner-profiles{margin:48px 0}.awards-profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.awards-profile-grid img{display:block;width:100%;height:auto}.awards-profile-grid .profile-graphic{min-width:0}@media(max-width:600px){.awards-profile-grid{grid-template-columns:1fr}}</style><style>@media(min-width: 760px){.cards > .award-card:last-child:nth-child(odd){grid-column:1 / -1;width:calc((100% - 24px)/2);justify-self:center;}}</style><style>.awards .cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:start}.awards .cards > .award-card:last-child:nth-child(odd){grid-column:auto;width:100%;justify-self:stretch}.award-card .copy{padding:18px}.award-card p{font-size:15px;line-height:1.65}@media(max-width:850px){.awards .cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.awards .cards{grid-template-columns:1fr}}</style></head>
+<body>
+<header class="site-header">
+<nav aria-label="Main navigation" class="nav">
+<a href="https://www.9to5runners.com/9to5_shoes_page1.html">Shoes</a>
+<a href="https://www.9to5runners.com/9to5_gear_page1.html">Gear</a>
+<a href="https://www.9to5runners.com/9to5_about.html">About</a>
+</nav>
+<a aria-label="9to5 Runners Home" href="https://www.9to5runners.com/index.html"><img alt="9to5 Runners logo" class="site-logo" onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'9TO5 RUNNERS',className:'display'}))" src="https://www.9to5runners.com/images/asset-313d0f249b137e11.jpg"/></a>
+<div class="search-wrap">
+<input aria-label="Search 9to5 Runners" class="search-input" placeholder="Search" type="search"/>
+<div aria-label="Search results" class="search-results"></div>
+</div>
+</header>
+<main class="awards wrap"><img alt="Best Trail Shoes of the Year 2026" src="images/best-trail-shoes-2026.png" style="display:block;width:100%;height:auto;margin:0 0 28px;border-radius:8px;"/><div class="eyebrow">THE 2026 TRAIL RUNNING SHOE AWARDS</div><h1 class="display">Best Trail Shoes of the Year</h1><div class="intro"><p>2026 was an incredible year for trail running shoes. From versatile all-around trainers to innovative ultra-distance racers and unexpected standouts, there was no shortage of great shoes to put miles on.</p><p>At 9 to 5 Runners, we all have different running styles, goals, and preferences. Whether we're cruising along gravel fire roads, navigating technical singletrack, or tackling ultra distances, what works for one reviewer might not work for another, and that's what makes these awards interesting.</p><p>Rather than crown one overall winner, each of our reviewers will select their favorite trail running shoe across six categories.</p><p>Real runners. Real miles. 100% our own opinions.</p><p>Welcome to the 9 to 5 Runners Best of 2026 Trail Running Shoe Awards!</p></div><nav class="award-nav"><a href="#cat0">All-Around</a><a href="#cat1">Ultra Distance</a><a href="#cat2">Recovery</a><a href="#cat3">Technical</a><a href="#cat4">Fast Racing</a><a href="#cat5">Sleeper Shoe of the Year</a></nav><section id="cat0"><h2 class="display"><span>01</span> All-Around</h2><div class="cards"><article class="award-card"><img alt="norda 055" src="images/trail-awards-01.jpg"/><div class="copy"><div class="pick">CODY’S PICK</div><h3 class="display">norda 055</h3><p>The 055 was the shoe I had been waiting for from norda. Yes, I have loved their other shoes and have raced in them, but apparently, I just wanted more foam. The 055 gave me more cushioning, the same great security, and a shoe I kept reaching for. Whether I was running smooth singletrack or navigating some questionable East Coast terrain that someone decided to call a trail, the 055 just worked.</p></div></article><article class="award-card"><img alt="adidas TERREX Agravic SL" src="images/trail-awards-02.jpg"/><div class="copy"><div class="pick">RYAN’S PICK</div><h3 class="display">adidas TERREX Agravic SL</h3><p>After my first run in this shoe, I knew it was love at first run. At $160, I believe the Agravic SL is the best all-around shoe you can buy. Not only this, but it's the best value buy as well. For $160, you're getting a very lively Lightstrike Pro midsole, my favorite ridge race laces, and a lightweight package. Add a wider and more accommodating fit (this is Adidas TERREX's most accommodating model to date, and thank the shoe gods, because it truly shows), and you have a shoe of the year. This is going to be my daily driver for many, many miles. Great for daily mileage, moderate terrain with a splash of technical when required, and fantastic on pavement and gravel fire roads. My all-around trail shoe of the year!</p></div></article><article class="award-card"><img alt="adidas TERREX Agravic SL" src="images/trail-awards-03.jpg"/><div class="copy"><div class="pick">BLAKE’S PICK</div><h3 class="display">adidas TERREX Agravic SL</h3><p>This one was an easy choice for me. The versatility and fun of the Agravic SL blew me away. On fire roads, chunky gravel, and flowy single-track the ride felt super smooth and fast. I found myself often accidentally pushing into tempo pace and just enjoying the scenery since the shoe seems to be doing the work.  The combination of Lightstrike Pro and midsole geometry worked together to feel both protective and fast. That being said, it was also nice and stable on uneven terrain, and nimble enough to dance around some technical sections. Overall if I wanted one shoe that could handle a wide variety of terrain and paces, the Agravic SL would definitely be my choice.</p></div></article></div></section><section id="cat1"><h2 class="display"><span>02</span> Ultra Distance</h2><div class="cards"><article class="award-card"><img alt="Nike ACG Ultrafly" src="images/trail-awards-04.jpg"/><div class="copy"><div class="pick">CODY’S PICK</div><h3 class="display">Nike ACG Ultrafly</h3><p>The Ultrafly is a shoe I had wanted ever since I saw it show up on the starting line at Western States. After what felt like 17 years of waiting, I finally got it on my feet, and it did not disappoint. The shoe fit me perfectly and provided a foam that hit that sweet spot of being comfortable enough for long distances while still being responsive. ACG got a lot right with this one.</p></div></article><article class="award-card"><img alt="norda 055" src="images/trail-awards-05.jpg"/><div class="copy"><div class="pick">RYAN’S PICK</div><h3 class="display">norda 055</h3><p>Team norda...I love you. I love you because you first gave me the 005 with a full slab of glorious TPEE in the midsole. Then, in 2026, you gave me more slab of TPEE in what became the 055, a max cushion beast. The 055 is my top pick for long runs and ultra distances. If I was doing a 50K, 50-miler, 100K...this would easily be my pick. The midsole gives you so much energy return for hours on hours, and the feet feel suspiciously fresh after running in a heavier overall package. Not to fret, the weight of this shoe isn't noticed whatsoever. The team at norda also gives us a beautiful Dyneema upper, as to be expected, with the best ridge race laces in the game, along with my new favorite feature: a built-in knitted bootie to keep debris out. This shoe is a monster adventure shoe, and it's my ultimate ultra-distance pick of 2026.</p></div></article><article class="award-card"><img alt="Brooks Cascadia Elite" src="images/trail-awards-06.jpg"/><div class="copy"><div class="pick">BLAKE’S PICK</div><h3 class="display">Brooks Cascadia Elite</h3><p>I wasn't sure what to expect out of this shoe, but I decided to take it out of the box and hit up some technical trails with lots of vert, and I hoped I didn't regret it. Fortunately I did not. The upper was super comfortable, it felt like a glove. The PEBA DNA Gold midsole was soft enough where it felt protective and cushioned, yet not too soft where it felt squirrely on uneven terrain. That paired with a unique horseshoe shaped carbon infused PEBAX plate allowed the shoe to feel soft and comfortable, yet give you some snap when bombing down groomers. The whole package was something I'd be happy going the distance in.</p></div></article></div></section><section id="cat2"><h2 class="display"><span>03</span> Recovery</h2><div class="cards"><article class="award-card"><img alt="The North Face Altamesa 500 v2" src="images/trail-awards-07.jpg"/><div class="copy"><div class="pick">CODY’S PICK</div><h3 class="display">The North Face Altamesa 500 v2</h3><p>This shoe is everything you want in a max-cushioned, comfortable cruiser. It babies my legs, and at this point in my running career, my legs need all the help they can get. Sometimes I just want to get out on the trails, enjoy the miles, and not feel every rock Pennsylvania has to offer.</p></div></article><article class="award-card"><img alt="The North Face Altamesa 500 v2" src="images/trail-awards-08.jpg"/><div class="copy"><div class="pick">RYAN’S PICK</div><h3 class="display">The North Face Altamesa 500 v2</h3><p>As the years progress, we seem to be getting more and more stack in our midsoles...so it's a good thing that I refer to myself as a cushion king. My favorite max-stack shoe for long and slow days has easily been the North Face Altamesa 500 v2. I was so unimpressed with the first version, finding the midsole dead and the fit oddly narrow. However, the updated midsole was upgraded to a supercritical TPU nitrogen-infused DREAM foam, and it's made all the difference. Cushy, but so stable. TNF also gave this shoe a wider and more accommodating fit, with a wide toe box. The SURFACE CTRL SC2 rubber outsole is able to handle wet conditions and pretty technical terrain. I took this on an absolute torrential downpour of a 50K race, and this shoe excelled. All this in a significantly lighter package than v1. The Altamesa is my favorite max-cushion shoe of the 2026 year.</p></div></article><article class="award-card"><img alt="Salomon Ultra Glide 4" src="images/trail-awards-09.jpg"/><div class="copy"><div class="pick">BLAKE’S PICK</div><h3 class="display">Salomon Ultra Glide 4</h3><p>The Ultra Glide 4 was my first introduction to the Ultra Glide, and I was surprised how I enjoyed the shoe. I loved all the protection and stability underfoot and was something I'd throw on if I wanted to take it easy on some rolling gravel trails, or groomed double track. My legs always felt happy afterwards.</p></div></article></div></section><section id="cat3"><h2 class="display"><span>04</span> Technical</h2><div class="cards"><article class="award-card"><img alt="HOKA Zinal 3" src="images/trail-awards-10.jpg"/><div class="copy"><div class="pick">CODY’S PICK</div><h3 class="display">HOKA Zinal 3</h3><p>For those who haven't experienced East Coast trails, we don't believe in moving rocks out of the way. The Zinal 3 sits lower to the ground and provides the control and confidence I want on technical terrain. This isn't a shoe I'm looking to go 50 miles in, but for tackling the Beast Coast, it's fantastic.</p></div></article><article class="award-card"><img alt="HOKA Tecton X 4" src="images/trail-awards-11.jpg"/><div class="copy"><div class="pick">RYAN’S PICK</div><h3 class="display">HOKA Tecton X 4</h3><p>The HOKA Tecton X 4 contained all of the improvements I wanted out of this model. The team gave us better heel cushioning, a slightly softer midsole, and a better upper, all for just a little less weight. Still similar to the X 3, yet enough to make all the difference. I'm not sure how people view my pick here, but the Tecton X 4 was the shoe I utilized on the most technical terrain out here in the Pacific Northwest. Rooty, rocky, scrambling across wet conditions, and I felt the most secure in this stable shoe. I like the built-in bootie that comes in this package because it helps keep debris out easily. One of the best built-in booties, in my opinion. I love the confidence I feel when cruising on a mellow downhill grade, yet on terrain where every step and foothold matters, with the Tecton X 4, I get that confidence I need. Hence, it's my pick for my favorite technical shoe of 2026.</p></div></article><article class="award-card"><img alt="HOKA Speedgoat 7" src="images/trail-awards-12.jpg"/><div class="copy"><div class="pick">BLAKE’S PICK</div><h3 class="display">HOKA Speedgoat 7</h3><p>This one was hard to pick between the Salomon Genesis 2, and the Speedgoat 7, but the Speedgoat ultimately one. Even though the Genesis 2 might be a tad more nimble and stable, I think the Speedgoat is more fun and finally returns the shoe back to its golden days. It still has a narrow pointed toe-box that made me wish I went up half a size, but besides that the midsole was protective enough to roll over rocks, the 5mm Vibram lugs bit into dirt, sand, and gripped rocks great, and the shoe was both comfortable and confident on technical terrain. This makes me really excited for the Speedgoat 7 Evo next year that gets a Matryx upper and ATPU midsole.</p></div></article></div></section><section id="cat4"><h2 class="display"><span>05</span> Fast Racing</h2><div class="cards"><article class="award-card"><img alt="HOKA Tecton X 4" src="images/trail-awards-13.jpg"/><div class="copy"><div class="pick">CODY’S PICK</div><h3 class="display">HOKA Tecton X 4</h3><p>The Tecton X 4 was a bit of a surprise for me in how much I enjoyed it and how easy it was to pick up the pace. For me, I'm not racing many sub-ultra distances, so when I think of a fast trail racing shoe, I'm thinking about ultras. And yes, I'm using the word fast very loosely here. But this is a shoe I'm lining up in when I want to race.</p></div></article><article class="award-card"><img alt="ASICS METAFUJI Trail 2" src="images/trail-awards-14.jpg"/><div class="copy"><div class="pick">RYAN’S PICK</div><h3 class="display">ASICS METAFUJI Trail 2</h3><p>If I wanted to go fast and quick on the trail, the ASICS METAFUJI Trail 2, the pair of boots that took both Tom Evans and Ben Dhiman to 1st place finishes at UTMB, is the pick for me this year. A lively and responsive dual-density midsole constructed of variations of FF LEAP foam, along with a carbon fiber plate, I found this shoe to react quickly and carry me quickly forward. I loved the secure fit and the right lug depth to keep me locked into easy-to-moderate terrain. I like this shoe for the half marathon up to 20-mile distance for a speedy jaunt. Huge win for quick laces on this model. Very secure and easy to use. When I'm in need of speed (call me Vin Diesel, baby...family), the METAFUJI Trail 2 is my weapon of choice.</p></div></article><article class="award-card"><img alt="HOKA Tecton X 4" src="images/trail-awards-15.jpg"/><div class="copy"><div class="pick">BLAKE’S PICK</div><h3 class="display">HOKA Tecton X 4</h3><p>While I think the Nike ACG Ultrafly wins for the fastest, snappiest trail shoe this year, the Tecton X 4 is the one I'd pick for almost any trail race. I raced a trail half marathon in it, and I had no lack of confidence in its grip. I was able to haul on both downhills and gravel sections; plus it cornered great on sharp switchbacks. Overall it was a shoe that felt effortlessly fast and versatile.</p></div></article></div></section><section id="cat5"><h2 class="display"><span>06</span> Sleeper Shoe of the Year</h2><div class="cards"><article class="award-card"><img alt="Salomon Aero Glide GRVL 4" src="images/trail-awards-16.jpg"/><div class="copy"><div class="pick">CODY’S PICK</div><h3 class="display">Salomon Aero Glide GRVL 4</h3><p>While I don't think Salomon making a good trail shoe is exactly breaking news, the Aero Glide GRVL 4 was a fantastic shoe that I think a lot of people overlooked. I think when people see GRVL in the name, they immediately assume it's a shoe for nicely maintained gravel paths and the occasional dirt road.</p><p>Ohhhhh, but can this shoe handle the trails! Don't let four missing vowels dictate where you run in this shoe.</p></div></article><article class="award-card"><img alt="PandaPrank Orbis" src="images/trail-awards-17.jpg"/><div class="copy"><div class="pick">RYAN’S PICK</div><h3 class="display">PandaPrank Orbis</h3><p>Blake and I wrote up a full review on the Orbis, a total surprise shoe from a completely unknown brand to me this year. The intent of the Underdog Award is to give light to a newer and under-the-radar brand that a lot of people might overlook. Well, my Underdog Award goes to PandaPrank Orbis, the brand's debut trail shoe and a massive splash into the market. The Orbis comes with a full slab of TPEE (my favorite, if you know me), along with a durable monomesh upper, a wonderful 4-4.5mm Vibram outsole, and a spacious fit. I found the Orbis to be lively, stable, and well-suited for true trail terrain. Mis-marketed as a gravel shoe, the Orbis can do so much more than smooth fire roads...it's ready to tackle tough singletrack on moderate terrain. I'm really excited about PandaPrank and how they came to market with such a solid debut. We're going to see a lot more from them, and I'm so here for it!</p></div></article><article class="award-card"><img alt="Salomon Aero Glide GRVL 4" src="images/trail-awards-18.jpg"/><div class="copy"><div class="pick">BLAKE’S PICK</div><h3 class="display">Salomon Aero Glide GRVL 4</h3><p>While not a new brand or even a new model, I feel like the Aero Glide GRVL 4 deserves some attention for popularizing the new "gravel" category. Road-to-trail shoes have been around for ages, but Salomon really wanted to make a distinct cultural shift with the gravel category. It's for people who don't want to have to think about whether they need a road or trail shoe. Salomon wanted to make a shoe that felt good on roads but had enough grip if you happened to end up on a gravel canal path or singletrack around the park. A shoe for the "urban explorer."</p><p>While I think some of this is exaggerated marketing, as someone who has a lot of rolling hills right from my doorstep, it's nice having a shoe that is cushioned, energetic, and smooth on the road but has enough grip and lockdown for when I go off-road. It's a shoe I love to take on vacation because it can handle bike paths, sandy beaches, and even some moderate trails if I'm in a pinch.</p></div></article></div></section><section class="awards-affiliate" style="margin:48px 0;padding:28px 0;border-top:1px solid #444;"><h2 class="display" style="font-size:26px;line-height:1.2;margin-bottom:16px;">Shop Running Warehouse</h2><p style="margin-bottom:18px;">Support 9 to 5 Runners by shopping through our affiliate link.</p><a href="https://www.runningwarehouse.com/?from=ntfr" rel="sponsored noopener noreferrer" style="display:inline-block;background:var(--blue);color:white;padding:12px 22px;border-radius:6px;text-decoration:none;" target="_blank">Shop Running Warehouse</a><h2 class="display" style="font-size:22px;line-height:1.2;margin:30px 0 12px;">Disclosure Statement</h2><p style="line-height:1.65;">All selections and opinions are 100% our own. This article contains affiliate links, which may earn us a commission at no additional cost to you.</p></section><section class="permanent-profiles"><div class="profile-graphic"><img alt="Cody runner profile" src="https://www.9to5runners.com/images/asset-1aedc199f244fb6c.png"/><a aria-label="Cody YouTube" class="profile-link youtube" href="https://www.youtube.com/@The_Shoe_In_With_Cody" rel="noopener noreferrer" target="_blank"></a><a aria-label="Cody Instagram" class="profile-link instagram" href="https://www.instagram.com/the_shoe_in_with_cody/" rel="noopener noreferrer" target="_blank"></a></div><div class="profile-graphic"><img alt="Ryan runner profile" src="https://www.9to5runners.com/images/ryan-runner-profile.png"/></div><div class="profile-graphic"><img alt="Blake runner profile" src="https://www.9to5runners.com/images/asset-10125957c16f6865.png"/></div></section></main>
+<footer class="footer">
+<h2 class="display footer-title">Connect</h2>
+<p class="meta">Built for runners who clock in, log miles, and keep chasing big goals.</p>
+<div style="margin:18px 0;"><a href="https://www.9to5runners.com/privacy-policy.html" style="text-decoration:underline;">Privacy Policy</a></div><div class="socials">
+<a aria-label="Instagram" href="https://www.instagram.com/9to5runners/" rel="noopener noreferrer" target="_blank">
+<svg fill="none" viewbox="0 0 24 24"><rect height="18" rx="5" stroke="currentColor" stroke-width="2" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r="1.1"></circle></svg>
+</a>
+</div>
+</footer>
+<script>
+const searchIndex = [
+{ title: "Best Trail Shoes of the Year 2026", url: "https://www.9to5runners.com/9to5_best_trail_shoes_2026.html", type: "Shoe Awards", keywords: "trail running shoes 2026 awards cody ryan blake best ultra technical gravel" },
+{ title: "Best Road Shoes of the Year 2026", url: "https://www.9to5runners.com/9to5_best_road_shoes_2026.html", type: "Shoe Awards", keywords: "road running shoes 2026 awards" },
+
+/* nike-alphafly-4-review-search-entry */ {title: "Nike Alphafly 4 Review", url: "https://www.9to5runners.com/9to5_shoes_nike_alphafly_4_review.html", type: "Review", keywords: "Nike Alphafly 4 Review"}, 
+{ title: "PandaPrank Orbis Review", url: "https://www.9to5runners.com/9to5_shoes_pandaprank_orbis.html", type: "Shoe Review", keywords: "PandaPrank Orbis Ryan Blake road trail gravel" },
+{ title: 'Topo Specter 3 Review', url: 'https://www.9to5runners.com/9to5_shoes_topo_specter_3.html', type: 'Shoe Review', keywords: 'topo specter 3 ryan cody emily daily trainer revfoam atpu' },
+
+{ title: 'adidas Adizero Adios Pro 5 Review', url: 'https://www.9to5runners.com/9to5_shoes_adidas_adizero_adios_pro_5.html', type: 'Shoe Review', keywords: 'adidas adizero adios pro 5 cody blake eric race day marathon' },
+      { title: "Salomon GRVL Concept Review", type: "Shoe Review", tags: "salomon grvl concept gravel road to trail ryan", url: "https://www.9to5runners.com/9to5_shoes_salomon_grvl_concept.html" },
+      { title: "Nike Marathon Race Shoes 2027", type: "First Look", tags: "nike apex swooshfly 2027 marathon race shoes zoomx lt skyx carbon blake", url: "https://www.9to5runners.com/9to5_article_nike_marathon_race_shoes_2027.html" },
+  { title: "ASICS METAFUJI Trail 2 Review", type: "Shoe Review", tags: "asics metafuji trail 2 trail race day carbon plate ff leap ff blast asicsgrip ryan", url: "https://www.9to5runners.com/9to5_shoes_asics_metafuji_trail_2.html" },
+  { title: "Suunto Vertical 2 Review", type: "Gear Review", tags: "suunto vertical 2 trail ultra all mountain amoled maps navigation flashlight ryan watch", url: "https://www.9to5runners.com/9to5_gear_suunto_vertical_2.html" },
+  { title: "Nike Alphafly 4 Announcement", type: "First Look", tags: "nike alphafly 4 first look eric zoomx atomknit air zoom race day super shoe", url: "https://www.9to5runners.com/9to5_first_look_nike_alphafly_4.html" },
+  { title: "Saucony Endorphin Speed 6 Review", type: "Shoe Review", tags: "saucony endorphin speed 6 plated trainer pwrrun pbx nylon plate cody eric", url: "https://www.9to5runners.com/9to5_shoes_saucony_endorphin_speed_6.html" },
+  { title: "Mizuno Sky Prime Review", type: "Shoe Review", tags: "mizuno sky prime max cushion recovery easy day emily cody blake", url: "https://www.9to5runners.com/9to5_shoes_mizuno_sky_prime.html" },
+  { title: "ASICS SonicBlast 2 Review", type: "Shoe Review", tags: "asics sonicblast 2 plated trainer super trainer ff turbo squared ff blast max pebax astroplate emily cody blake", url: "https://www.9to5runners.com/9to5_shoes_asics_sonicblast_2.html" },
+  { title: "Inov-8 Trailfly Pro Review", type: "Shoe Review", tags: "inov-8 inov8 trailfly pro trail race day powerflow elite graphene cody ryan", url: "https://www.9to5runners.com/9to5_shoes_inov8_trailfly_pro.html" },
+
+  { title: "Nike Pegasus Plus 2 Review", type: "Shoe Review", tags: "nike pegasus plus 2 road daily trainer zoomx cody emily", url: "https://www.9to5runners.com/9to5_shoes_nike_pegasus_plus_2.html" },
+
+  { title: "Mount to Coast M1 Review", type: "Shoe Review", tags: "mount to coast m1 trail jetcell vibram megagrip ryan rachel", url: "https://www.9to5runners.com/9to5_shoes_mount_to_coast_m1.html" },
+  { title: "Craft Atmosfär 1 Review", type: "Shoe Review", tags: "craft atmosfar atmosfär 1 road max cushion px foam cody", url: "https://www.9to5runners.com/9to5_shoes_craft_atmosfar_1.html" },
+  { title: "ACG Made a Pickle Shoe?", type: "Article", tags: "nike acg picklejus trail first look ryan utmb chamonix goatek zoomx", url: "https://www.9to5runners.com/9to5_article_acg_picklejus.html" },
+  { title: "New Balance SuperComp Elite v6 Review", type: "Shoe Review", tags: "new balance supercomp elite v6 road race day carbon", url: "https://www.9to5runners.com/9to5_shoes_new_balance_sc_elite_v6.html" },
+  { title: "Saucony Endorphin XC Review", type: "Shoe Review", tags: "saucony endorphin xc race day spike", url: "https://www.9to5runners.com/9to5_shoes_saucony_endorphin_xc.html" },
+  { title: "ASICS Blazeblast Review", type: "Shoe Review", tags: "asics blazeblast gravel road", url: "https://www.9to5runners.com/9to5_shoes_asics_blazeblast.html" },
+  { title: "HOKA Tecton X 4 Review", type: "Shoe Review", tags: "hoka tecton x 4 trail race day carbon peba technical ryan", url: "https://www.9to5runners.com/9to5_shoes_hoka_tecton_x_4.html" },
+  { title: "Dynafish Xiaonian Review", type: "Shoe Review", tags: "dynafish xiaonian dynasuper versatile trainer lightweight eric", url: "https://www.9to5runners.com/9to5_shoes_dynafish_xiaonian.html" },
+  { title: "ON Cloudboom Strike 2 Review", type: "Shoe Review", tags: "on cloudboom strike 2 race day super shoe marathon carbon helion hf cody eric blake", url: "https://www.9to5runners.com/9to5_shoes_on_cloudboom_strike_2.html" },
+  { title: "Mizuno Wave Rider 30 Review", type: "Shoe Review", tags: "mizuno wave rider 30 road daily trainer enerzy nxt wave plate", url: "https://www.9to5runners.com/9to5_shoes_mizuno_wave_rider_30.html" },
+  { title: "norda 055 Review", type: "Shoe Review", tags: "norda 055 trail all mountain arnitel tpee dyneema max cushion", url: "https://www.9to5runners.com/9to5_shoes_norda_055.html" },
+  { title: "HOKA Clifton Pro Review", type: "Shoe Review", tags: "hoka clifton pro daily trainer proglide scf eva rocker", url: "https://www.9to5runners.com/9to5_shoes_hoka_clifton_pro.html" },
+  { title: "New Balance SC Rebel Review", type: "Shoe Review", tags: "new balance sc rebel plated daily trainer energy arc infinion foam workout speed", url: "https://www.9to5runners.com/9to5_shoes_new_balance_sc_rebel.html" },
+  { title: "ASICS Novablast 6 Review", type: "Shoe Review", tags: "asics novablast 6 daily trainer ff turbo 2 road versatile", url: "https://www.9to5runners.com/9to5_shoes_asics_novablast6.html" },
+  { title: "Dera B01 Trail Running Belt Review", type: "Gear Review", tags: "dera b01 trail running belt hydrapak ultraflask dial fit no bounce", url: "https://www.9to5runners.com/9to5_gear_dera_b01.html" },
+  { title: "Suunto Spark Review", type: "Gear Review", tags: "suunto spark open ear wireless headphones bluetooth running audio", url: "https://www.9to5runners.com/9to5_gear_suunto_spark.html" },
+  { title: "Janji Revy Pack", type: "Gear Review", tags: "janji revy pack backpack fastpacking travel hydration laptop", url: "https://www.9to5runners.com/9to5_gear_janji_revy_pack.html" },
+  { title: "Puma Deviate Pure Nitro", type: "Shoe Review", tags: "puma deviate pure nitro peba pumagrip daily trainer uptempo", url: "https://www.9to5runners.com/9to5_shoes_puma_deviatepurenitro.html" },
+  { title: "Saucony Paramount Max", type: "Shoe Review", tags: "saucony paramount max incredirun max cushion easy recovery long run", url: "https://www.9to5runners.com/9to5_shoes_saucony_paramountmax.html" },
+  { title: "ASICS Gel Nimbus 28", type: "Shoe Review", tags: "asics road max cushion daily trainer", url: "https://www.9to5runners.com/9to5_shoes_asics_nimbus28.html" },
+  { title: "Rachel", type: "Reviewer", tags: "rachel rachel_lynn07 ultrarunner coach community builder gear reviewer women in ultrarunning", url: "https://www.9to5runners.com/reviewer-rachel.html" },
+  { title: "Ryan", type: "Reviewer", tags: "run fitzy run substack instagram trail gear reviewer", url: "https://www.9to5runners.com/9to5_about.html" },
+  { title: "Cody", type: "Reviewer", tags: "shoe in with cody youtube instagram reviewer", url: "https://www.9to5runners.com/9to5_about.html" },
+  { title: "Blake", type: "Reviewer", tags: "tfxc shoes youtube instagram reviewer", url: "https://www.9to5runners.com/9to5_about.html" },
+  { title: "Eric", type: "Reviewer", tags: "raddadbodtv youtube instagram reviewer", url: "https://www.9to5runners.com/9to5_about.html" }
+];
+
+function setupSiteSearch() {
+  const input = document.querySelector(".search-input");
+  const results = document.querySelector(".search-results");
+  if (!input || !results) return;
+
+  function render(query) {
+    const q = query.trim().toLowerCase();
+
+    if (!q) {
+      results.classList.remove("active");
+      results.innerHTML = "";
+      return;
+    }
+
+    const matches = searchIndex
+      .filter(item => `${item.title} ${item.type} ${item.tags}`.toLowerCase().includes(q))
+      .slice(0, 8);
+
+    results.classList.add("active");
+    results.innerHTML = matches.length
+      ? matches.map(item => `
+          <a class="search-result" href="${item.url}">
+            <span class="search-result-title">${item.title}</span>
+            <span class="search-result-meta">${item.type}</span>
+          </a>
+        `).join("")
+      : `<div class="search-empty">No results found.</div>`;
+  }
+
+  input.addEventListener("input", event => render(event.target.value));
+
+  input.addEventListener("keydown", event => {
+    if (event.key === "Enter") {
+      const first = results.querySelector(".search-result");
+      if (first) first.click();
+    }
+
+    if (event.key === "Escape") {
+      input.value = "";
+      results.classList.remove("active");
+    }
+  });
+
+  document.addEventListener("click", event => {
+    if (!event.target.closest(".search-wrap")) {
+      results.classList.remove("active");
+    }
+  });
+}
+
+setupSiteSearch();
+</script>
+<style>
+/* Homepage hero height + Featured Stories visibility fix */
+body .hero{
+  min-height:420px !important;
+  height:420px !important;
+}
+body .hero-inner{
+  padding-bottom:42px !important;
+}
+body .featured-stories{
+  display:block !important;
+  visibility:visible !important;
+  overflow:visible !important;
+  clear:both !important;
+  padding-top:54px !important;
+  margin-top:0 !important;
+}
+body .featured-stories-title,
+body .featured-stories h2{
+  display:block !important;
+  visibility:visible !important;
+  font-family:"Bowlby One SC", Impact, sans-serif !important;
+  font-size:42px !important;
+  line-height:1.35 !important;
+  margin:0 0 28px 0 !important;
+  padding:0 0 12px 0 !important;
+  height:auto !important;
+  max-height:none !important;
+  overflow:visible !important;
+  clip-path:none !important;
+}
+@media(max-width:768px){
+  body .hero{
+    min-height:360px !important;
+    height:360px !important;
+  }
+  body .hero-inner{
+    padding-bottom:34px !important;
+  }
+  body .featured-stories{
+    padding-top:38px !important;
+  }
+  body .featured-stories-title,
+  body .featured-stories h2{
+    font-size:34px !important;
+    line-height:1.35 !important;
+  }
+}
+</style>
+<style>
+/* FINAL matching homepage section heading fix */
+.home-section-title{
+  font-family:"Bowlby One SC", Impact, sans-serif !important;
+  font-size:32px !important;
+  line-height:1.18 !important;
+  text-transform:uppercase !important;
+  letter-spacing:.4px !important;
+  margin:0 0 24px 0 !important;
+  padding:0 0 6px 0 !important;
+  height:auto !important;
+  max-height:none !important;
+  overflow:visible !important;
+  display:block !important;
+  color:inherit !important;
+}
+@media(max-width:768px){
+  .home-section-title{
+    font-size:28px !important;
+    line-height:1.2 !important;
+  }
+}
+</style>
+<style>
+/* FINAL: Latest Reviews and Latest From YouTube use identical typography */
+.homepage-section-heading{
+  font-family:"Bowlby One SC", Impact, sans-serif !important;
+  font-size:32px !important;
+  line-height:1.05 !important;
+  letter-spacing:.4px !important;
+  text-transform:uppercase !important;
+  margin:0 !important;
+}
+@media(max-width:768px){
+  .homepage-section-heading{
+    font-size:28px !important;
+  }
+}
+</style>
+<style>
+/* Hero containment fix */
+.hero{
+  position:relative !important;
+  overflow:hidden !important;
+  isolation:isolate;
+}
+.hero::after{
+  pointer-events:none;
+}
+#shoes{
+  position:relative;
+  z-index:1;
+  clear:both;
+}
+</style>
+<style>body{background:#fff!important;color:#111!important;font-family:Arial,Helvetica,sans-serif!important}.site-header,.footer{color:#fff}.nav a{color:#fff}.awards{background:#fff;color:#111}.award-card{background:#f7f7f7!important;border:1px solid #dedede!important;border-radius:12px}.award-card img{background:#fff!important}.awards .pick,.awards .eyebrow{color:#2165be}.award-nav a{color:#2165be}.awards-affiliate{background:#f7f7f7;border:1px solid #dedede!important;border-radius:18px;padding:28px!important}.awards-affiliate p{color:#333!important}.awards-affiliate a{color:#fff!important}.permanent-profiles{max-width:1100px;margin:48px auto 28px;padding-top:18px;border-top:1px solid #e5e5e5}.profile-graphic{position:relative;width:100%;margin:0 0 8px;line-height:0}.profile-graphic:last-child{margin-bottom:0}.profile-graphic img{width:100%;height:auto;display:block;object-fit:contain;background:#fff}.profile-link{position:absolute;display:block;z-index:4;border-radius:10px}.profile-link.youtube{left:70.5%;top:39%;width:8%;height:14%}.profile-link.instagram{left:80.5%;top:38%;width:6.5%;height:15%}.profile-link:hover{outline:3px solid rgba(40,120,217,.45)}@media(max-width:768px){.permanent-profiles{margin-top:38px;padding-top:14px}.profile-graphic{margin-bottom:4px}}</style></body>
+</html>
