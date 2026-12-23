@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>New Balance Rebel Run v6 Review | 9to5 Runners</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root {
+  --dark:#232323;
+  --blue:#2878d9;
+  --black:#050505;
+  --light:#f4f4f4;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+body {
+  background:#fff;
+  color:#111;
+  font-family:Arial, Helvetica, sans-serif;
+  font-weight:700;
+}
+a { color:inherit; }
+.display {
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  text-transform:uppercase;
+  letter-spacing:.4px;
+  line-height:.9;
+}
+.site-header {
+  height:98px;
+  background:var(--dark);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:sticky;
+  top:0;
+  z-index:50;
+  box-shadow:0 8px 22px rgba(0,0,0,.2);
+}
+.nav {
+  position:absolute;
+  left:38px;
+  top:36px;
+  display:flex;
+  gap:55px;
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  font-size:18px;
+  text-transform:uppercase;
+}
+.nav a {
+  color:#fff;
+  text-decoration:underline;
+  text-decoration-thickness:2px;
+  text-underline-offset:3px;
+}
+.site-logo {
+  width:150px;
+  height:84px;
+  object-fit:contain;
+  display:block;
+}
+.search-wrap {
+  position:absolute;
+  right:34px;
+  top:24px;
+  width:260px;
+  z-index:60;
+}
+.search-input {
+  width:100%;
+  height:42px;
+  border:2px solid rgba(255,255,255,.22);
+  border-radius:999px;
+  background:#111;
+  color:#fff;
+  padding:0 18px;
+  font-family:"Oswald", Arial, sans-serif;
+  font-size:16px;
+  outline:none;
+}
+.search-input::placeholder { color:rgba(255,255,255,.72); }
+.search-input:focus { border-color:var(--blue); }
+.search-results {
+  display:none;
+  position:absolute;
+  top:50px;
+  right:0;
+  width:330px;
+  max-height:360px;
+  overflow:auto;
+  background:#101010;
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:16px;
+  box-shadow:0 15px 35px rgba(0,0,0,.35);
+  padding:10px;
+}
+.search-results.active { display:block; }
+.search-result {
+  display:block;
+  padding:12px 13px;
+  border-radius:10px;
+  color:#fff;
+  text-decoration:none;
+}
+.search-result:hover { background:var(--blue); }
+.search-result-title {
+  display:block;
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  font-size:15px;
+  line-height:1;
+  text-transform:uppercase;
+}
+.search-result-meta {
+  display:block;
+  margin-top:5px;
+  color:rgba(255,255,255,.72);
+  font-size:13px;
+}
+
+.hero {
+  min-height:640px;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.84) 0%, rgba(0,0,0,.35) 48%, rgba(0,0,0,.12) 100%),
+    url("images/asset-67c7d10077f18645.jpg");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:flex-end;
+}
+.hero-inner {
+  width:100%;
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 34px 58px;
+  color:#fff;
+}
+.kicker {
+  font-family:"Oswald", Arial, sans-serif;
+  font-size:18px;
+  text-transform:uppercase;
+  letter-spacing:2px;
+  margin-bottom:14px;
+}
+.hero h1 {
+  font-size:clamp(54px, 8vw, 104px);
+  max-width:820px;
+  text-shadow:0 6px 12px rgba(0,0,0,.6);
+}
+.hero-sub {
+  max-width:640px;
+  font-size:22px;
+  line-height:1.32;
+  margin-top:20px;
+}
+.btn {
+  display:inline-block;
+  background:var(--blue);
+  color:#fff;
+  border-radius:999px;
+  padding:12px 22px 13px;
+  text-decoration:none;
+  font-family:"Oswald", Arial, sans-serif;
+  font-size:17px;
+  line-height:1;
+  margin-top:22px;
+}
+
+.review-shell {
+  max-width:1180px;
+  margin:0 auto;
+  padding:54px 34px 80px;
+}
+.intro-grid {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:42px;
+  align-items:start;
+}
+.intro-copy h2,
+.section h2,
+.spec-title,
+.profile-title {
+  font-size:48px;
+  margin-bottom:20px;
+}
+.intro-copy p,
+.section p {
+  font-size:18px;
+  line-height:1.55;
+  color:#222;
+  margin-bottom:18px;
+}
+.spec-card {
+  background:#111;
+  color:#fff;
+  border-radius:24px;
+  padding:24px;
+  position:sticky;
+  top:122px;
+}
+.spec-card h3 {
+  font-size:32px;
+  margin-bottom:18px;
+}
+.spec-list {
+  display:grid;
+  gap:13px;
+}
+.spec-row {
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px solid rgba(255,255,255,.16);
+  padding-bottom:10px;
+  gap:20px;
+}
+.spec-row span:first-child { color:#bbb; }
+.spec-row span:last-child {
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  text-transform:uppercase;
+}
+.runner-wrap {
+  text-align:center;
+  margin-top:20px;
+}
+.runner-wrap img {
+  width:100%;
+  max-width:260px;
+  object-fit:contain;
+}
+
+.takeaway {
+  margin:42px 0;
+  background:#f0f5ff;
+  border-left:8px solid var(--blue);
+  border-radius:20px;
+  padding:24px;
+}
+.takeaway h3 {
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  font-size:34px;
+  line-height:.95;
+  text-transform:uppercase;
+  margin-bottom:12px;
+}
+.takeaway p {
+  font-size:18px;
+  line-height:1.45;
+}
+
+.section {
+  margin:62px 0;
+}
+.section-label {
+  color:var(--blue);
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  text-transform:uppercase;
+  font-size:16px;
+  margin-bottom:10px;
+}
+.photo-block{
+  max-width:700px;
+  margin:34px auto 0;
+}
+.photo-block img{
+  width:100%;
+  height:320px;
+  object-fit:contain;
+  object-position:center;
+  background:#fff;
+  border-radius:18px;
+  display:block;
+}
+
+
+
+
+
+.gallery {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  margin-top:24px;
+}
+.gallery img {
+  width:100%;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  border-radius:18px;
+  display:block;
+}
+.profile-card {
+  margin-top:70px;
+  background:#111;
+  color:#fff;
+  border-radius:28px;
+  padding:30px;
+  display:grid;
+  grid-template-columns:140px 1fr;
+  gap:24px;
+  align-items:center;
+}
+.profile-card img {
+  width:140px;
+  height:140px;
+  object-fit:cover;
+  border-radius:50%;
+}
+.profile-name {
+  color:var(--blue);
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  font-size:54px;
+  line-height:.9;
+  text-transform:uppercase;
+}
+.profile-card p {
+  margin-top:10px;
+  line-height:1.45;
+  color:#e8e8e8;
+}
+.back-link {
+  display:inline-block;
+  margin-top:34px;
+  color:var(--blue);
+  font-family:"Oswald", Arial, sans-serif;
+  font-size:18px;
+}
+
+.footer {
+  background:var(--dark);
+  color:#fff;
+  text-align:center;
+  padding:28px 20px 34px;
+}
+.footer-title {
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  font-size:34px;
+  line-height:1;
+  margin-bottom:14px;
+}
+.instagram {
+  display:inline-flex;
+  color:#fff;
+  text-decoration:none;
+}
+.instagram svg {
+  width:52px;
+  height:52px;
+  display:block;
+}
+
+@media(max-width:900px) {
+  .site-header {
+    flex-wrap:wrap;
+    height:auto !important;
+    min-height:118px;
+    padding-bottom:10px;
+  }
+  .site-logo { width:122px; height:70px; }
+  .nav { left:14px; top:32px; gap:20px; font-size:12px; }
+  .search-wrap {
+    position:static;
+    width:calc(100% - 28px);
+    margin:8px auto 10px;
+    order:3;
+  }
+  .search-results { left:0; right:auto; width:100%; }
+  .hero { min-height:500px; }
+  .review-shell,
+  .hero-inner { padding-left:20px; padding-right:20px; }
+  .intro-grid,
+  .two-col,
+  .profile-card {
+    grid-template-columns:1fr;
+  }
+  .spec-card { position:static; }
+  .gallery { grid-template-columns:1fr; }
+  .intro-copy h2,
+  .section h2,
+  .spec-title,
+  .profile-title { font-size:38px; }
+}
+
+
+.spec-horizontal{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+background:#fff;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+border:1px solid #e8e8e8;
+margin:34px 0 10px;
+overflow:hidden;
+align-items:stretch;
+}
+.spec-item{
+padding:22px 12px;
+text-align:center;
+border-right:1px solid #ececec;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+min-height:112px;
+}
+.spec-item:last-child{border-right:none;}
+.spec-item span{
+display:block;
+font-family:"Oswald",Arial,sans-serif;
+font-size:15px;
+text-transform:uppercase;
+letter-spacing:.8px;
+color:#666;
+margin-bottom:12px;
+line-height:1;
+}
+.spec-item strong{
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:"Bowlby One SC",Impact,sans-serif;
+font-size:24px;
+line-height:1;
+min-height:50px;
+text-align:center;
+}
+
+@media(max-width:900px){
+
+.spec-horizontal{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+background:#fff;
+border-radius:18px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+border:1px solid #e8e8e8;
+margin:34px 0 10px;
+overflow:hidden;
+align-items:stretch;
+}
+.spec-item{
+padding:22px 12px;
+text-align:center;
+border-right:1px solid #ececec;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+min-height:112px;
+}
+.spec-item:last-child{border-right:none;}
+.spec-item span{
+display:block;
+font-family:"Oswald",Arial,sans-serif;
+font-size:15px;
+text-transform:uppercase;
+letter-spacing:.8px;
+color:#666;
+margin-bottom:12px;
+line-height:1;
+}
+.spec-item strong{
+display:flex;
+align-items:center;
+justify-content:center;
+font-family:"Bowlby One SC",Impact,sans-serif;
+font-size:24px;
+line-height:1;
+min-height:50px;
+text-align:center;
+}
+
+@media(max-width:900px){
+  .runner-profile-row{
+  display:grid;
+  grid-template-columns:200px 1fr;
+  gap:40px;
+  align-items:center;
+}
+  .runner-profile-photo{
+  width:200px;
+  height:200px;
+  border-radius:50%;
+  object-fit:cover;
+  display:block;
+}
+  .runner-profile-top {
+    flex-direction:column;
+  }
+  .runner-stats {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+
+.reviewer-clean-photo {
+    margin: 0 auto;
+  }
+  .reviewer-clean-top {
+    flex-direction: column;
+    gap: 14px;
+  }
+  .reviewer-clean-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+.runner-profile-mock {
+  max-width:1100px;
+  margin:80px auto 40px;
+  padding-top:30px;
+  border-top:1px solid #e5e5e5;
+}
+.runner-profile-image-wrap {
+  position:relative;
+  width:100%;
+}
+.runner-profile-image-wrap img {
+  width:100%;
+  display:block;
+  border-radius:8px;
+}
+.profile-hotspot {
+  position:absolute;
+  display:block;
+  z-index:5;
+}
+.youtube-hotspot {
+  left:70.5%;
+  top:39%;
+  width:8%;
+  height:14%;
+}
+.instagram-hotspot {
+  left:80.5%;
+  top:38%;
+  width:6.5%;
+  height:15%;
+}
+.profile-hotspot:hover {
+  outline:3px solid rgba(40,120,217,.45);
+  border-radius:12px;
+}
+@media(max-width:700px) {
+  .runner-profile-mock {
+    margin:56px auto 30px;
+  }
+}
+
+
+/* 9to5 Runners Responsive System */
+html { scroll-behavior:smooth; }
+img { max-width:100%; }
+
+@media (max-width:1100px){
+  .site-header{min-height:118px!important;height:auto!important;flex-wrap:wrap;padding:12px 16px 14px;gap:10px;}
+  .nav{position:static!important;order:1;width:100%;justify-content:center;gap:28px!important;font-size:14px!important;}
+  .site-header > a[aria-label*="Home"]{order:0;}
+  .site-logo{width:124px!important;height:70px!important;}
+  .search-wrap{position:static!important;order:2;width:min(520px,100%)!important;margin:0 auto!important;}
+  .search-results{left:0!important;right:auto!important;width:100%!important;}
+  .hero{min-height:440px!important;}
+  .hero-inner,.wrap,.review-shell,.shoe-wrap,.intro,.page-layout{padding-left:22px!important;padding-right:22px!important;}
+  .featured-grid,.reviews-grid,.videos-grid,.brand-grid,.intro-grid,.page-layout,
+  .filters{position:static!important;}
+}
+
+@media (max-width:768px){
+  body{overflow-x:hidden;}
+  .nav{gap:18px!important;font-size:12px!important;}
+  .hero{min-height:360px!important;background-position:center!important;}
+  .hero h1,.hero-title{font-size:clamp(42px,12vw,64px)!important;}
+  .hero-copy,.hero-sub{font-size:18px!important;}
+  .section-title,.page-title,.intro h2,.intro-copy h2,.section h2{font-size:34px!important;}
+  .review-shell{padding-top:34px!important;}
+  .intro-copy p,.section p{font-size:16px!important;line-height:1.6!important;}
+  .spec-horizontal{grid-template-columns:repeat(2,1fr)!important;margin:28px 0 12px!important;}
+  .spec-item{min-height:92px!important;padding:18px 10px!important;border-bottom:1px solid #ececec;}
+  .spec-item:nth-child(2n){border-right:none!important;}
+  .spec-item:last-child{grid-column:1/-1;border-bottom:none!important;}
+  .spec-item strong{font-size:20px!important;min-height:auto!important;}
+  .spec-item span{font-size:13px!important;}
+  .photo-block{max-width:100%!important;margin-top:24px!important;}
+  .photo-block img{width:100%!important;height:auto!important;max-height:320px!important;object-fit:contain!important;}
+  .review-row{grid-template-columns:1fr!important;gap:18px!important;}
+  .review-thumb img{height:auto!important;max-height:260px!important;object-fit:contain!important;}
+  .review-content h3,.review-name,.card-title{font-size:26px!important;}
+  .filter-pills{gap:8px!important;}
+  .filter-pills button,.clear-filters,.btn,.read-link,.page-btn{min-height:42px;}
+  .runner-profile-mock{margin:48px auto 28px!important;padding-top:22px!important;}
+  .runner-profile-image-wrap img{border-radius:6px!important;}
+  .youtube-hotspot{left:68%!important;top:37%!important;width:10%!important;height:16%!important;}
+  .instagram-hotspot{left:80%!important;top:36%!important;width:9%!important;height:18%!important;}
+  .footer{padding:28px 16px 34px!important;}
+}
+
+@media (max-width:480px){
+  .site-header{min-height:132px!important;}
+  .nav{gap:14px!important;font-size:11px!important;}
+  .site-logo{width:112px!important;height:62px!important;}
+  .hero{min-height:320px!important;}
+  .hero-inner,.wrap,.review-shell,.shoe-wrap,.intro,.page-layout{padding-left:16px!important;padding-right:16px!important;}
+  .spec-horizontal{grid-template-columns:1fr!important;}
+  .spec-item{border-right:none!important;}
+  .runner-profile-mock{display:none;}
+}
+
+
+
+/* Miles Tested */
+.miles-tested{
+  margin:34px 0 42px;
+  padding:24px 26px;
+  background:#fff;
+  border:1px solid #e8e8e8;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.miles-tested h2{
+  margin:0 0 18px;
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:26px;
+  line-height:1;
+  text-transform:uppercase;
+}
+.miles-tested-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;
+}
+.miles-tested-item{
+  padding:16px 18px;
+  border:1px solid #ececec;
+  border-radius:14px;
+  background:#fafafa;
+}
+.miles-tested-item span{
+  display:block;
+  margin-bottom:6px;
+  color:#666;
+  font-family:"Oswald",Arial,sans-serif;
+  font-size:14px;
+  font-weight:700;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+}
+.miles-tested-item strong{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:20px;
+  line-height:1.1;
+}
+@media(max-width:760px){
+  .miles-tested-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+
+/* Miles Tested — single-row desktop layout */
+.miles-tested-grid{
+  display:flex !important;
+  justify-content:center !important;
+  align-items:stretch !important;
+  gap:12px !important;
+  flex-wrap:nowrap !important;
+}
+.miles-tested-item{
+  flex:1 1 0 !important;
+  min-width:0 !important;
+  max-width:none !important;
+}
+@media(max-width:760px){
+  .miles-tested-grid{
+    flex-wrap:wrap !important;
+  }
+  .miles-tested-item{
+    flex:1 1 180px !important;
+  }
+}
+
+/* Shoe review callout boxes — template */
+.two-col {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:26px;
+  margin-top:24px;
+}
+.callout {
+  background:#f3f3f3;
+  border-radius:22px;
+  padding:24px;
+}
+.callout h3 {
+  font-family:"Bowlby One SC", Impact, sans-serif;
+  font-size:28px;
+  line-height:1;
+  text-transform:uppercase;
+  margin-bottom:12px;
+}
+.callout ul {
+  padding-left:20px;
+  line-height:1.55;
+  font-size:16px;
+}
+@media(max-width:760px){
+  .two-col{grid-template-columns:1fr!important;}
+}
+
+/* Full-width shoe review callouts */
+.paramount-callouts{
+  margin:56px 0;
+  width:100%;
+}
+.paramount-callouts .two-col{
+  width:100%;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+}
+@media(max-width:760px){
+  .paramount-callouts .two-col{
+    grid-template-columns:1fr!important;
+  }
+}
+
+/* Review disclosure */
+.review-disclosure{
+  width:100%;
+  margin:26px 0 54px;
+  padding:22px 24px;
+  background:#f3f3f3;
+  border-radius:22px;
+}
+.review-disclosure h3{
+  margin:0 0 10px;
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:20px;
+  line-height:1;
+  text-transform:uppercase;
+}
+.review-disclosure p{
+  margin:0;
+  font-size:15px;
+  line-height:1.55;
+}
+</style>
+<style>
+/* Paramount Max review-specific layout */
+.paramount-hero{
+  min-height:560px;
+  background-size:cover !important;
+  background-position:center !important;
+}
+.paramount-main{
+  max-width:1020px;
+  margin:0 auto;
+  padding:60px 34px 80px;
+}
+.paramount-intro{
+  max-width:860px;
+  font-size:18px;
+  line-height:1.62;
+}
+.paramount-intro p{margin-bottom:18px;}
+.paramount-specs{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  background:#fff;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+  border:1px solid #e8e8e8;
+  margin:34px 0 48px;
+  overflow:hidden;
+}
+.paramount-spec{
+  padding:22px 12px;
+  text-align:center;
+  border-right:1px solid #ececec;
+  min-height:112px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+.paramount-spec:last-child{border-right:none;}
+.paramount-spec span{
+  font-family:"Oswald",Arial,sans-serif;
+  font-size:15px;
+  text-transform:uppercase;
+  letter-spacing:.8px;
+  color:#666;
+  margin-bottom:12px;
+}
+.paramount-spec strong{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:24px;
+  line-height:1;
+}
+.paramount-photo{
+  width:700px;
+  max-width:100%;
+  height:320px;
+  margin:36px auto;
+  background:#fff;
+  border-radius:18px;
+  overflow:hidden;
+}
+.paramount-photo img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  display:block;
+}
+.paramount-section{margin-top:68px;}
+.paramount-section h2{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:44px;
+  line-height:1;
+  text-transform:uppercase;
+  margin-bottom:24px;
+}
+.paramount-reviewer{margin-bottom:26px;}
+.paramount-reviewer:last-child{margin-bottom:0;}
+.paramount-reviewer h3{
+  color:var(--blue);
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:18px;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.paramount-reviewer p{
+  font-size:17px;
+  line-height:1.6;
+  margin-bottom:14px;
+}
+.buy-skip{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:22px;
+  margin:58px 0 46px;
+}
+.buy-skip article{
+  background:#f4f4f4;
+  border:1px solid #e4e4e4;
+  border-radius:18px;
+  padding:28px;
+}
+.buy-skip h2{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:30px;
+  text-transform:uppercase;
+  line-height:1;
+  margin-bottom:14px;
+}
+.buy-skip p{font-size:17px;line-height:1.55;}
+.permanent-profiles{
+  max-width:1100px;
+  margin:48px auto 28px;
+  padding-top:18px;
+  border-top:1px solid #e5e5e5;
+}
+.profile-graphic{
+  position:relative;
+  width:100%;
+  margin:0 0 8px;
+  line-height:0;
+}
+.profile-graphic:last-child{margin-bottom:0;}
+.profile-graphic img{
+  width:100%;
+  height:auto;
+  display:block;
+  object-fit:contain;
+  background:#fff;
+}
+.profile-link{
+  position:absolute;
+  display:block;
+  z-index:4;
+  border-radius:10px;
+}
+.profile-link.youtube{
+  left:70.5%;
+  top:39%;
+  width:8%;
+  height:14%;
+}
+.profile-link.instagram{
+  left:80.5%;
+  top:38%;
+  width:6.5%;
+  height:15%;
+}
+.profile-link:hover{outline:3px solid rgba(40,120,217,.45);}
+@media(max-width:800px){
+  .paramount-main{padding:42px 20px 60px;}
+  .paramount-specs{grid-template-columns:repeat(2,1fr);}
+  .paramount-spec:last-child{grid-column:1/-1;}
+  .paramount-photo{height:auto;}
+  .paramount-photo img{height:auto;}
+  .paramount-section h2{font-size:34px;}
+  .buy-skip{grid-template-columns:1fr;}
+  .permanent-profiles{margin-top:38px;padding-top:14px;}
+  .profile-graphic{margin-bottom:4px;}
+}
+</style>
+<meta content="New Balance Rebel Run v6 Review | 9to5 Runners" property="og:title"/><meta content="New Balance Rebel Run v6 Review | 9to5 Runners" name="twitter:title"/><meta content="Five reviewers, 128 miles: is the Rebel back to its lightweight, uptempo roots?" name="description"/><meta content="Five reviewers, 128 miles: is the Rebel back to its lightweight, uptempo roots?" property="og:description"/><meta content="Five reviewers, 128 miles: is the Rebel back to its lightweight, uptempo roots?" name="twitter:description"/><style>
+.permanent-profiles{
+  max-width:1100px;
+  margin:48px auto 28px;
+  padding-top:18px;
+  border-top:1px solid #e5e5e5;
+}
+.profile-graphic{
+  position:relative;
+  width:100%;
+  margin:0 0 8px;
+  line-height:0;
+}
+.profile-graphic:last-child{margin-bottom:0;}
+.profile-graphic img{
+  width:100%;
+  height:auto;
+  display:block;
+  object-fit:contain;
+  background:#fff;
+}
+.profile-link{
+  position:absolute;
+  display:block;
+  z-index:4;
+  border-radius:10px;
+}
+.profile-link.youtube{
+  left:70.5%;
+  top:39%;
+  width:8%;
+  height:14%;
+}
+.profile-link.instagram{
+  left:80.5%;
+  top:38%;
+  width:6.5%;
+  height:15%;
+}
+.profile-link:hover{outline:3px solid rgba(40,120,217,.45);}
+@media(max-width:800px){
+  .permanent-profiles{margin-top:38px;padding-top:14px;}
+  .profile-graphic{margin-bottom:4px;}
+}
+</style><style>
+.review-bottom-links{
+  max-width:1100px;
+  margin:20px auto 8px;
+  padding-top:22px;
+  border-top:1px solid #e5e5e5;
+  display:flex;
+  justify-content:space-between;
+  gap:18px;
+  flex-wrap:wrap;
+}
+.review-bottom-links a{
+  color:#2878d9;
+  text-decoration:none;
+  font-size:16px;
+  font-weight:700;
+}
+.review-bottom-links a:hover{
+  text-decoration:underline;
+}
+@media(max-width:700px){
+  .review-bottom-links{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+</style><style data-disclosure-style="true">
+.review-disclosure{
+  max-width:1100px;
+  margin:40px auto 0;
+  padding:22px 24px;
+  background:#f3f3f3;
+  border-radius:18px;
+}
+.review-disclosure h3{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:24px;
+  line-height:1;
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.review-disclosure p{
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:15px;
+  line-height:1.55;
+  color:#444;
+}
+</style><style data-buy-skip-style="true">
+.buy-skip{
+  max-width:1100px;
+  margin:44px auto 0;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:22px;
+}
+.buy-skip article{
+  background:#f3f3f3;
+  border-radius:20px;
+  padding:26px;
+}
+.buy-skip h2{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  font-size:30px;
+  line-height:1;
+  text-transform:uppercase;
+  margin-bottom:16px;
+}
+.buy-skip ul{
+  margin:0;
+  padding-left:20px;
+}
+.buy-skip li{
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:16px;
+  line-height:1.55;
+  color:#333;
+  margin-bottom:10px;
+}
+.buy-skip li:last-child{margin-bottom:0;}
+@media(max-width:800px){
+  .buy-skip{grid-template-columns:1fr;}
+}
+</style><style data-affiliate-buy-style="true">
+.affiliate-buy{
+  max-width:1100px;
+  margin:44px auto 0;
+  padding:28px;
+  border:1px solid #dedede;
+  border-radius:20px;
+  background:#f7f7f7;
+  text-align:center;
+}
+.affiliate-buy h3{
+  font-family:"Bowlby One SC",Impact,sans-serif;
+  text-transform:uppercase;
+  font-size:28px;
+  line-height:1.05;
+  margin-bottom:12px;
+}
+.affiliate-buy p{
+  max-width:760px;
+  margin:0 auto 18px;
+  font-size:16px;
+  line-height:1.55;
+}
+.affiliate-buy-button{
+  display:inline-block;
+  padding:14px 24px;
+  border-radius:999px;
+  background:#2878d9;
+  color:#fff;
+  text-decoration:none;
+  font-family:"Oswald",Arial,sans-serif;
+  font-size:18px;
+  font-weight:700;
+}
+.affiliate-buy-button:hover{background:#1f63b3;}
+.affiliate-buy .affiliate-note{
+  margin-top:14px;
+  margin-bottom:0;
+  font-size:13px;
+  color:#666;
+}
+</style><link href="https://www.9to5runners.com/9to5_shoes_new_balance_rebel_run_v6.html" rel="canonical"/><meta content="https://www.9to5runners.com/9to5_shoes_new_balance_rebel_run_v6.html" property="og:url"/><meta content="https://www.9to5runners.com/9to5_shoes_adidas_adizero_adios_pro_5.html" name="twitter:url"/><style>
+.affiliate-buy,.review-disclosure{margin:42px 0;padding:24px;background:#f3f3f3;border-radius:22px}
+.affiliate-buy h2,.review-disclosure h3{font-family:"Bowlby One SC",Impact,sans-serif;text-transform:uppercase;line-height:1;margin-bottom:14px}
+.affiliate-buy p,.review-disclosure p{font-size:16px;line-height:1.6;margin-bottom:16px}
+.affiliate-buy a{display:inline-block;background:#2878d9;color:#fff;text-decoration:none;border-radius:999px;padding:12px 20px;font-family:"Oswald",Arial,sans-serif}
+</style><style>.paramount-section p,.paramount-intro p{margin-bottom:28px;line-height:1.7}.paramount-section p:last-child{margin-bottom:0}</style><style>
+/* Four reviewer mileage cards */
+.miles-tested-grid{grid-template-columns:repeat(4,minmax(0,1fr));}
+@media(max-width:720px){.miles-tested-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+</style><meta content="https://www.9to5runners.com/images/new-balance-rebel-run-v6-hero.webp" property="og:image"/><meta content="https://www.9to5runners.com/images/new-balance-rebel-run-v6-hero.webp" name="twitter:image"/><script>window.va = window.va || function () {(window.vaq = window.vaq || []).push(arguments);};</script><script defer="" src="/_vercel/insights/script.js"></script><style> .paramount-spec strong{overflow-wrap:anywhere}.paramount-spec:last-child strong{font-size:clamp(14px,1.7vw,20px);line-height:1.15;text-align:center}.calum-profile-link{display:block}.calum-profile-link:focus-visible{outline:3px solid #2878d9;outline-offset:4px}</style></head>
+<body>
+<header class="site-header">
+<nav aria-label="Main navigation" class="nav">
+<a href="9to5_shoes_page1.html">Shoes</a>
+<a href="9to5_gear_page1.html">Gear</a>
+<a href="9to5_about.html">About</a>
+</nav>
+<a aria-label="9to5 Runners Home" href="index.html"><img alt="9to5 Runners logo" class="site-logo" src="images/asset-313d0f249b137e11.jpg"/></a>
+<div class="search-wrap">
+<input aria-label="Search 9to5 Runners" class="search-input" placeholder="Search" type="search"/>
+<div aria-label="Search results" class="search-results"></div>
+</div>
+</header>
+<section class="hero paramount-hero" style="background-image:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.35),rgba(0,0,0,.08)),url('images/new-balance-rebel-run-v6-hero.webp');background-size:cover;background-position:center;"><div class="hero-inner"><div class="kicker">Road Shoe Review</div><h1 class="display">New Balance Rebel Run v6 Review</h1><p class="hero-sub">Five reviewers, 128 miles: is the Rebel back to its lightweight, uptempo roots?</p><a class="btn" href="9to5_shoes_page1.html">Back to Shoes</a></div></section>
+<main class="paramount-main">
+<section class="paramount-intro"><p>The New Balance Rebel Run v6 is here, and New Balance is taking the Rebel in a different direction. With a new midsole foam, a reduction in stack height, and a return to its lightweight, uptempo roots, the v6 looks to recapture some of the magic that made the earlier iterations so popular.</p>
+<p>But is going backward actually a step forward?</p>
+<p>For this review, five members of the 9 to 5 Runners crew put the Rebel v6 through its paces. With different running styles, training goals, and opinions on how much foam we actually need under our feet, we're bringing five unique perspectives to the table.</p>
+<p>From everyday miles to tempo workouts, we break down the good, the bad, our individual verdicts, and whether the Rebel v6 is worth its $150 price tag.</p>
+<p><strong>Five runners. One shoe. Probably five different opinions. That's the beauty of the 9 to 5 Runners.</strong></p></section>
+<div class="paramount-photo"><img alt="New Balance Rebel Run v6 side profile" src="images/new-balance-rebel-run-v6-side.webp"/></div>
+<section class="paramount-specs"><div class="paramount-spec"><span>Price</span><strong>$150</strong></div><div class="paramount-spec"><span>Stack</span><strong>35 / 29 mm</strong></div><div class="paramount-spec"><span>Drop</span><strong>6 mm</strong></div><div class="paramount-spec"><span>Weight</span><strong>7.7 oz (218 g)</strong></div><div class="paramount-spec"><span>Category</span><strong>Lightweight Daily Trainer</strong></div></section>
+<section class="miles-tested"><h2>Miles Tested — 128 Total</h2><div class="miles-tested-grid"><div class="miles-tested-item"><span>Cody</span><strong>26 Miles</strong></div><div class="miles-tested-item"><span>Eric</span><strong>24 Miles</strong></div><div class="miles-tested-item"><span>Emily</span><strong>26 Miles</strong></div><div class="miles-tested-item"><span>Blake</span><strong>27 Miles</strong></div><div class="miles-tested-item"><span>Calum</span><strong>25 Miles</strong></div></div></section>
+<section class="paramount-section"><h2>The Good</h2><div class="paramount-reviewer"><h3>Cody</h3><p>I feel like New Balance reversed course from the v5 and brought the Rebel v6 back to its roots. It's a lightweight daily trainer that you can get your everyday miles in while having a new midsole foam that allows you to pick up the pace for a tempo workout.</p>
+<p>One of the biggest complaints I heard about the v5 was that it felt too soft for any type of speedwork. I think the changes made to the v6 are going to bring a lot of people back to the Rebel lineup. It gives you a legitimate speed-day shoe without the need for a plate. Believe it or not, we used to run fast without carbon fiber under our feet.</p>
+<p>I also found the lockdown of the Rebel v6 to be really nice. The tongue might be one of my favorites in a running shoe right now. I laced it up and completely forgot it was there. Considering how some brands seem to be actively trying to cut off circulation to the top of my foot, this was a welcomed change.</p>
+<p>Despite the reduction in stack height, I didn't feel the ground nearly as much as I anticipated. There's certainly more ground feel, but it never became something that bothered me. Apparently, we don't need 45 mm of foam to survive a run.</p></div>
+<div class="paramount-reviewer"><h3>Eric</h3><p>The Rebel is BACK! I LOVED earlier iterations of the shoe as a light uptempo trainer that was great for some faster daily sessions or even unplated speed work. The shoe has some great pop of the ground and performed wonderful on an 8 mile progression run I did this week.</p>
+<p>The Rebel Run v6 is pace versatile and capable of a variety of sessions. I think that it will be accommodating to most foot strikes patterns as well but most likely favors a mid/forefoot striker</p>
+<p>The Upper strikes a good balance of breathable yet comfortable and has phenomenal lockdown.</p></div>
+<div class="paramount-reviewer"><h3>Emily</h3><p>New Balance listened to the people when they created the Rebel Run V6. They knew the Rebel was struggling — what was once a peppy tempo trainer was now falling flat in a lot of ways. The big highlight of V6 is the decision to get rid of the FuelCell foam midsole and replace it with their new Infinion foam. This changed the ride for me in a positive way. V5 of this shoe just felt soft but lacked some energy return. V6 feels much more responsive and energetic thanks to the Infinion. This foam also feels like it has much more elasticity, making it lively underfoot while providing a very snappy ride, especially at faster paces.</p>
+<p>I'm usually a runner who likes more stack underfoot, but the 35mm in the heel didn't bother me at all here. I felt like I had plenty of protection while still feeling my foot really engage with the road. The shoe just melted to my foot, and I felt like I was in a perfect rhythm. It's just extremely versatile and rivals something like the Adidas EVO SL in the sense that you can race in this shoe if you want, but it can also go long and easy.</p>
+<p>The upper of the Rebel V6 was also very comfortable. It's minimal and lightweight but provides the perfect amount of protection for your uptempo work. The outsole also gripped the pavement without any issues.</p></div>
+<div class="paramount-reviewer"><h3>Blake</h3><p>After being pretty disappointed with the last couple of Rebel versions, I'm happy to say the Rebel v6 is a step in the right direction. The v5 became this really soft, mushy daily trainer that felt a bit blocky underfoot. The v6 fixes a lot of that by bringing back some of the responsiveness and liveliness that made the earlier Rebels so fun.</p>
+<p>The midsole feels more slender and nimble, with better ground feel and a little more bounce despite having the same 35mm-29mm stack height. The reasoning is the switch from FuelCell to the ATPU based Infinion foam. It reminds me quite a bit of the Rebel v2, which is probably my favorite version of the shoe. The upper has also been refined, moving away from the boxy fit of the v5 to something a bit more snug and streamlined.</p>
+<p>Overall, this feels less like a mushy daily trainer and more like the lightweight, uptempo trainer the Rebel used to be. It's my favorite Rebel in the past few years, and it's a pretty clear improvement over the last two versions.</p></div>
+<div class="paramount-reviewer"><h3>Calum</h3><p>Goodbye FuelCell, hello Infinion. The Rebel series has always been one of my favorites over the few years I have been running with the light, energetic, and nimble ride that has never let me down. I believe the switch to PEBA for the Rebel was the right choice as the previous versions with the PEBA blend had some durability issues, but I believe they have all been sorted out now with the new foam.</p>
+<p>The overall ride has been very enjoyable for me. The midsole has plenty of snap and bounce to handle race pace workouts while still being comfortable enough at slower paces to use during recovery runs. The upper works really well for me with a wider fit and a flexible heel collar. The upper also has a thin layer of padding in the heel collar and tongue, which is also gusseted so it does not move around during the run.</p></div></section>
+<div class="paramount-photo"><img alt="New Balance Rebel Run v6 detail" src="images/new-balance-rebel-run-v6-detail.webp"/></div>
+<section class="paramount-section"><h2>The Bad</h2><div class="paramount-reviewer"><h3>Cody</h3><p>The reduction in stack height changes how I personally see myself using the Rebel. One of the reasons I really enjoyed the v5 was the additional stack. It was the first Rebel that I felt comfortable taking into double-digit mileage with ease.</p>
+<p>The v6 feels more geared toward shorter daily miles and tempo days rather than longer efforts. In bringing the Rebel back to its roots, I think New Balance sacrificed some of its versatility. As a dad runner approaching 40, I've grown rather fond of having a little extra foam between me and my questionable life decisions.</p>
+<p>From a sizing perspective, the shoe felt a tad short. Nothing to write home about, but it's something worth noting.</p>
+<p>This last one might be a little petty, but removing FuelCell from the name and adding "Run" just doesn't hit for me. Why not just call it what we're all going to call it anyway — the Rebel v6? I'm glad New Balance clarified that we're supposed to run in it, though.</p>
+<p>Naming conventions across the running shoe industry are getting increasingly odd, and as a data guy, I'm starting to think these brands need a data governance committee.</p></div>
+<div class="paramount-reviewer"><h3>Eric</h3><p>The sizing here feels very off. The shoe says it is 28.5cm but that is the length of all my other 10.5s which fit noticeably longer. The shoe is short so HALF SIZE UP!</p>
+<p>While not something I personally would put in “bad” I understand that I’m not everybody so I’ll say that the foam is on the firmer side. The lower stack paired with the firmer ATPU Infineon foam will definitely have some runner frustrated if they were introduced to the Rebel line with the v5.</p></div>
+<div class="paramount-reviewer"><h3>Emily</h3><p>I think my only real question mark about the Rebel V6 is durability. Sure, I think the Infinion foam will hold up for a while, as will the upper and outsole. But when will this foam start to feel dead? 35mm isn't a ton by today's standards, and I wonder if the foam will compress a lot faster than it would in a higher-stack shoe. I'd love a little more stack. Maybe just like, 2mm more in the heel? But it's not a deal breaker.</p></div>
+<div class="paramount-reviewer"><h3>Blake</h3><p>I'm still not particularly impressed with New Balance's Infinion foam. I've had mixed experiences with it: I wasn't a fan of it in the SC Elite, thought it was okay in the SC Rebel, and here it's fine, but nothing special. Despite New Balance leaning into ATPU technology, I feel like the overall performance of its foams hasn't improved if not gotten worse in some cases.</p>
+<p>The Rebel v6 is more responsive and lively than the previous versions, but it still lacks an aggressive rocker or that extra snap that would make it feel like a true uptempo trainer (I guess that's what the SC Rebel is for). It's a fun lightweight trainer, but it doesn't have that really propulsive feeling I'd want when pushing into faster workouts.</p>
+<p>While I like that it reminds me of the Rebel v2, feeling like a four-year-old shoe isn't necessarily a compliment. I was hoping New Balance would take what made those earlier versions great and build on it with something more modern.</p></div>
+<div class="paramount-reviewer"><h3>Calum</h3><p>The stability is still mediocre at best; the wide base does help a bit, but the ride is a bit tippy in turns. The rubber has also been wearing down rather fast for me, even though I have not put many miles on it yet. It also does not like going longer distances, and I have noticed that it can bottom out a little bit in longer efforts. I also kind of wish the laces gripped a bit better as they liked to come loose.</p></div></section>
+<section class="paramount-section"><h2>The Verdict</h2><div class="paramount-reviewer"><h3>Cody</h3><p>I really enjoyed the New Balance Rebel v6 for what it is: a lightweight, lower-to-the-ground daily trainer that can handle speedwork without relying on a plate.</p>
+<p>New Balance brought some of the personality back to the Rebel that I think many longtime fans of the lineup were missing. It's a fun shoe that encourages you to pick up the pace, even when your training plan and Garmin strongly suggest otherwise.</p>
+<p>However, if you're looking for a more versatile daily trainer with additional cushioning and long-run capabilities, you might be a little disappointed with the direction New Balance took.</p>
+<p>I wouldn't necessarily call the v6 an upgrade or a downgrade from the v5. It's simply a different interpretation of what the Rebel should be. New Balance essentially gave the Rebel an identity crisis and then reminded it who it was.</p></div>
+<div class="paramount-reviewer"><h3>Eric</h3><p>I’m a fan. I feel like the shoe lost its identity with the v5. The Rebel was made an affordable speed options for people who didn’t want to train with a plate. It had more of a traditional racing flat feel. I feel like it’s returned to form and those who tried the earlier models will be happy with it. Just make sure to half size up!</p></div>
+<div class="paramount-reviewer"><h3>Emily</h3><p>The Rebel really feels rejuvenated in V6. If you didn't like V5, I highly suggest giving this new version a shot. If you're in the market for a trainer with a bit more ground feel, look no further. To Infinion and beyond!</p></div>
+<div class="paramount-reviewer"><h3>Blake</h3><p>The New Balance Rebel v6 is a welcome course correction. It's more responsive, nimble, and lively than the v5, with a more streamlined upper and a ride that feels much closer to the Rebel v2. Rather than being another overly soft daily trainer, it gets back to being a lightweight, uptempo shoe.</p>
+<p>I'm still not wowed by the Infinion foam, and I wish there were a little more rocker and snap for faster running. But despite those shortcomings, this is easily my favorite Rebel in the past few years. It's a decent upgrade and a step back in the right direction for the Rebel lineup.</p></div>
+<div class="paramount-reviewer"><h3>Calum</h3><p>I love this shoe for most types of runs, and I think other athletes that like light and energetic shoes will enjoy this just as much as I do. This also does go back to the old-school Rebel formula of being a fast, lower-to-the-ground shoe for a cheaper price.</p></div></section>
+<section class="paramount-section"><h2>Worth the Price?</h2><div class="paramount-reviewer"><h3>Cody</h3><p>At <strong>$150</strong>, I think the Rebel v6 is worth the price if you're looking for a lightweight, lower-stack daily trainer that you can lace up for speedwork without needing a plate.</p>
+<p>If you've been missing the days of the Rebel v2, I think there's a lot to like about this iteration. It brings back some of that fun, lightweight and uptempo personality that made the Rebel so popular in the first place.</p>
+<p>However, if you fell in love with the v5 because of its softer midsole, additional stack height and long-run versatility, I think you might walk away a little disappointed.</p>
+<p><strong>The Rebel is back to being a Rebel. Whether that's a good thing depends on which version you fell in love with — and how much your aging legs appreciate cushioning.</strong></p></div>
+<div class="paramount-reviewer"><h3>Eric</h3><p>Yes and No. If you loved the v5 over other versions of the Rebel, then I expect you to dislike this version (at least as a replacement). The price is certainly fair compared to other models on the market in category. I would challenge those who liked the v5 to look at the v6 as a different shoe entirely, one that is capable of being a speed trainer for those who want a more traditional feel</p></div>
+<div class="paramount-reviewer"><h3>Emily</h3><p>In a sea of shoes that are around $200, finding one this good at $150 is a no-brainer. The Rebel Run V6 is absolutely worth the price.</p></div>
+<div class="paramount-reviewer"><h3>Blake</h3><p>I think the Rebel v6 is a decent upgrade, especially if you weren't a fan of how soft and mushy the last couple of versions became. It brings back some of the original Rebel character, with a lighter, more nimble ride that's better suited to uptempo running than everyday cruising.</p>
+<p>That said, the midsole foam isn't anything particularly special, and the lack of a more aggressive rocker or noticeable snap keeps it from standing out in the current lightweight trainer category. It's a solid option, but I wouldn't necessarily call it a must-buy unless you're specifically looking for a return to the older Rebel feel.</p></div>
+<div class="paramount-reviewer"><h3>Calum</h3><p>Absolutely worth the price. Nowadays, you cannot get this performance for only $150. The $150 price point is especially nice now that some trainers are going over $200.</p></div></section>
+<section class="buy-skip"><article><h2>Buy If</h2><ul><li>You enjoyed the earlier versions of the Rebel.</li><li>You want a lightweight, unplated trainer for faster workouts.</li><li>You prefer a responsive ride with more ground feel.</li><li>You’re looking for a performance trainer at a reasonable price.</li></ul></article><article><h2>Skip If</h2><ul><li>You loved the softer, higher-stack ride of the v5.</li><li>You need additional stability and support.</li><li>You prefer maximum cushioning for longer efforts.</li><li>You want a more aggressive, propulsive ride.</li></ul></article></section>
+<section class="paramount-section"><h2>Affiliate Link</h2><p>Shopping through our Running Warehouse affiliate link helps support 9 to 5 Runners at no additional cost to you.</p><p><a href="https://www.runningwarehouse.com/New_Balance_Rebel_Run_v6?from=ntfr" rel="sponsored noopener noreferrer" target="_blank">Shop the New Balance Rebel Run v6 at Running Warehouse</a></p></section>
+<section class="paramount-section"><h2>Disclaimer</h2><p>New Balance provided the shoes for this review. 9 to 5 Runners provides independent, honest reviews based on our own running experiences. All opinions expressed are those of the individual reviewers. This article contains affiliate links, and we may earn a commission from qualifying purchases at no additional cost to you.</p></section>
+<h2 style="margin:32px 0 20px">Meet the Reviewers</h2><section class="permanent-profiles"><div class="profile-graphic">
+<img alt="Cody runner profile" src="images/asset-1aedc199f244fb6c.png"/>
+<a aria-label="Cody YouTube" class="profile-link youtube" href="https://www.youtube.com/@The_Shoe_In_With_Cody" rel="noopener noreferrer" target="_blank"></a>
+<a aria-label="Cody Instagram" class="profile-link instagram" href="https://www.instagram.com/the_shoe_in_with_cody/" rel="noopener noreferrer" target="_blank"></a>
+</div><div class="profile-graphic">
+<img alt="Eric runner profile" src="images/asset-ed099a8cc8a077af.png"/>
+<a aria-label="Eric YouTube" class="profile-link youtube" href="https://www.youtube.com/@raddadbodtv" rel="noopener noreferrer" target="_blank"></a>
+<a aria-label="Eric Instagram" class="profile-link instagram" href="https://www.instagram.com/raddadbodtv/" rel="noopener noreferrer" target="_blank"></a>
+</div><div class="profile-graphic">
+<img alt="Emily runner profile" src="images/emily-runner-profile.png"/>
+<a aria-label="Emily YouTube" class="profile-link youtube" href="https://www.youtube.com/@RunLikeHeller" rel="noopener noreferrer" target="_blank"></a>
+<a aria-label="Emily Instagram" class="profile-link instagram" href="https://www.instagram.com/runlikeheller" rel="noopener noreferrer" target="_blank"></a>
+</div><div class="profile-graphic"><img alt="Blake runner profile" src="images/asset-10125957c16f6865.png"/><a aria-label="Blake YouTube" class="profile-link youtube" href="https://www.youtube.com/@tfxcShoes" rel="noopener noreferrer" target="_blank"></a></div><div class="profile-graphic"><a aria-label="Calum Instagram" class="calum-profile-link" href="https://www.instagram.com/calumsrunningreviews/" rel="noopener noreferrer" target="_blank"><img alt="Calum runner profile" src="images/calum-runner-profile.webp"/></a></div></section>
+<div class="review-bottom-links"><a href="9to5_shoes_adidas_terrex_agravic_sl.html">← Previous Review: Adidas TERREX Agravic SL</a> <a href="9to5_shoes_page1.html">Back to All Shoe Reviews</a></div></main>
+<footer class="footer">
+<div class="footer-title">Connect</div>
+<a aria-label="Follow 9to5 Runners on Instagram" class="instagram" href="https://www.instagram.com/9to5runners/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" fill="none" viewbox="0 0 24 24">
+<rect height="18" rx="5" stroke="currentColor" stroke-width="2" width="18" x="3" y="3"></rect>
+<circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2"></circle>
+<circle cx="17.2" cy="6.8" fill="currentColor" r="1.1"></circle>
+</svg>
+</a>
+</footer>
+<script>
+const searchIndex = [
+{"title": "New Balance Rebel Run v6 Review", "type": "Shoe Review", "tags": "new balance rebel run v6 road lightweight daily trainer uptempo tempo speed infinion cody eric emily blake calum", "keywords": "new balance rebel run v6 road lightweight daily trainer", "url": "https://www.9to5runners.com/9to5_shoes_new_balance_rebel_run_v6.html"},
+{"title": "TRE 2027 Picks", "type": "Article", "tags": "TRE 2027 picks HOKA Speedgoat EVO Salomon SLR Tempo Topo Atmos Max Phantom Plus NNormal Kjerag Raig INOV8 Trailfly Pro Adapter Hylo Surge TYR RZR Satisfy Roadie", "keywords": "TRE 2027 picks road trail", "url": "https://www.9to5runners.com/9to5_tre_2027_picks.html"},
+
+  {"title": "Adidas TERREX Agravic SL Review", "type": "Shoe Review", "tags": "adidas terrex agravic sl trail daily trainer lightstrike pro continental blake ryan", "url": "https://www.9to5runners.com/9to5_shoes_adidas_terrex_agravic_sl.html"},
+
+  {"title": "Holiday Gift Guide 2026", "type": "Gear", "tags": "holiday christmas gifts stocking stuffers running gear Open Fuel Speed Gel Mix + GelFlask 200ml Goodr Sunglasses ReviveRevel Shoe Cleaning Kit Janji Revy Pack Dera B01 Trail Running Belt Trigger Point Foam Roller", "url": "https://www.9to5runners.com/9to5_holiday_gift_guide_2026.html"},
+
+  { title: "Brooks Glycerin Max 3 Review", type: "Shoe", tags: "brooks glycerin max 3 road recovery max cushion daily trainer", url: "https://www.9to5runners.com/9to5_shoes_brooks_glycerin_max_3.html" },
+  { title: "PUMA Magnify NITRO 4 – TRE 2027", type: "Article", tags: "puma magnify nitro 4 road running shoes tre 2027 max cushioned daily trainer atpu", url: "https://www.9to5runners.com/9to5_tre_road_shoes_2027.html#puma" },
+  { title: "PUMA Deviate NITRO Elite Trail 2 and Voyage 05 – TRE 2027", type: "Article", tags: "puma deviate nitro elite trail 2 voyage 05 trail running shoes tre 2027", url: "https://www.9to5runners.com/9to5_tre_trail_shoes_2027.html#puma" },
+  { title: "INOV8 ROADFLY PRO ADAPTER and ROADFLY PRO – TRE 2027", type: "Article", tags: "inov8 roadfly pro adapter road running shoes tre 2027", url: "https://www.9to5runners.com/9to5_tre_road_shoes_2027.html#inov8" },
+  { title: "Craft Driv 1 and Horisont 1 – TRE 2027", type: "Article", tags: "craft driv 1 horisont 1 road running shoes tre 2027", url: "https://www.9to5runners.com/9to5_tre_road_shoes_2027.html#craft" },
+{ title: "The Running Event – Road Shoes Coming in 2027", url: "https://www.9to5runners.com/9to5_tre_road_shoes_2027.html", type: "First Look", keywords: "TRE running event road shoes 2027 salomon S/LAB SLR Max SLR Tempo Aero Drive Aero Blaze 5 Aero Glide 5 topo athletic atmos max phantom plus phantom 5 hoka clifton 12 mach 8 cielo speed x", tags: "TRE running event road shoes 2027 salomon S/LAB SLR Max SLR Tempo Aero Drive Aero Blaze 5 Aero Glide 5 topo athletic atmos max phantom plus phantom 5 hoka clifton 12 mach 8 cielo speed x" },
+
+{ title: "The Running Event – Trail Shoes Coming in 2027", url: "https://www.9to5runners.com/9to5_tre_trail_shoes_2027.html", type: "First Look", keywords: "TRE running event trail shoes 2027 saucony peregrine ultralite xodus ride guide salomon s/lab pulsar 5 gravel concept 2 aero glide 5 grvl aero blaze 5 gravel gtx mammut aenergy trail speed all mountain endurance ultra brooks cascadia 21 glycerin trail mizuno wave mujin XII wave mujin 12 the north face tnf summit vectiv pro 4 vectiv enduris 5 vectiv sky altamesa 100 asics trabuco max 6 asics trabuco 15 on running cloudultra pro 2 cloudmonster trail cloudultra 4 topo athletic vista 2 mtn 5 la sportiva prodigio pro 2 talento pro talento inov8 trailfly pro adapter adapter-flex hoka tecton x mt tecton x rt speedgoat 7 evo carbitex gearflex mafate x 2 proglide x nnormal kjerag raig tomir 3 tomir 03 craft nordlite pro 2 mayhem", tags: "TRE running event trail shoes 2027 saucony peregrine ultralite xodus ride guide salomon s/lab pulsar 5 gravel concept 2 aero glide 5 grvl aero blaze 5 gravel gtx mammut aenergy trail speed all mountain endurance ultra brooks cascadia 21 glycerin trail mizuno wave mujin XII wave mujin 12 the north face tnf summit vectiv pro 4 vectiv enduris 5 vectiv sky altamesa 100 asics trabuco max 6 asics trabuco 15 on running cloudultra pro 2 cloudmonster trail cloudultra 4 topo athletic vista 2 mtn 5 la sportiva prodigio pro 2 talento pro talento inov8 trailfly pro adapter adapter-flex hoka tecton x mt tecton x rt speedgoat 7 evo carbitex gearflex mafate x 2 proglide x nnormal kjerag raig tomir 3 tomir 03 craft nordlite pro 2 mayhem" },
+
+{ title: "Best Trail Shoes of the Year 2026", url: "https://www.9to5runners.com/9to5_best_trail_shoes_2026.html", type: "Shoe Awards", keywords: "trail running shoes 2026 awards cody ryan blake best ultra technical gravel" },
+{ title: "Best Road Shoes of the Year 2026", url: "https://www.9to5runners.com/9to5_best_road_shoes_2026.html", type: "Shoe Awards", keywords: "road running shoes 2026 awards" },
+
+{ title: 'Topo Specter 3 Review', url: '9to5_shoes_topo_specter_3.html', type: 'Shoe Review', keywords: 'topo specter 3 ryan cody emily daily trainer revfoam atpu' },
+
+{ title: 'adidas Adizero Adios Pro 5 Review', url: '9to5_shoes_adidas_adizero_adios_pro_5.html', type: 'Shoe Review', keywords: 'adidas adizero adios pro 5 cody blake eric race day marathon' },
+      { title: "Salomon GRVL Concept Review", type: "Shoe Review", tags: "salomon grvl concept gravel road to trail ryan", url: "9to5_shoes_salomon_grvl_concept.html" },
+  { title: "Salomon GRVL Concept Review", type: "Shoe Review", tags: "asics metafuji trail 2 trail race day carbon plate ff leap ff blast asicsgrip ryan", url: "9to5_shoes_asics_metafuji_trail_2.html" },
+  { title: "Suunto Vertical 2 Review", type: "Gear Review", tags: "suunto vertical 2 trail ultra all mountain amoled maps navigation flashlight ryan watch", url: "9to5_gear_suunto_vertical_2.html" },
+  { title: "Nike Alphafly 4 Announcement", type: "First Look", tags: "nike alphafly 4 first look eric zoomx atomknit air zoom race day super shoe", url: "9to5_first_look_nike_alphafly_4.html" },
+  { title: "On Cloudspike XC Review", type: "Shoe Review", tags: "on cloudspike xc race day spike cross country helion hf fiberglass plate calum", url: "9to5_shoes_on_cloudspike_xc.html" },
+
+  { title: "Mizuno Sky Prime Review", type: "Shoe Review", tags: "mizuno sky prime max cushion recovery easy day emily cody blake", url: "9to5_shoes_mizuno_sky_prime.html" },
+  { title: "ASICS SonicBlast 2 Review", type: "Shoe Review", tags: "asics sonicblast 2 plated trainer super trainer ff turbo squared ff blast max pebax astroplate emily cody blake", url: "9to5_shoes_asics_sonicblast_2.html" },
+  { title: "Inov-8 Trailfly Pro Review", type: "Shoe Review", tags: "inov-8 inov8 trailfly pro trail race day powerflow elite graphene cody ryan", url: "9to5_shoes_inov8_trailfly_pro.html" },
+
+  { title: "Nike Pegasus Plus 2 Review", type: "Shoe Review", tags: "nike pegasus plus 2 road daily trainer zoomx cody emily", url: "9to5_shoes_nike_pegasus_plus_2.html" },
+
+  { title: "Mount to Coast M1 Review", type: "Shoe Review", tags: "mount to coast m1 trail jetcell vibram megagrip ryan rachel", url: "9to5_shoes_mount_to_coast_m1.html" },
+  { title: "Craft Atmosfär 1 Review", type: "Shoe Review", tags: "craft atmosfar atmosfär 1 road max cushion px foam cody", url: "9to5_shoes_craft_atmosfar_1.html" },
+  { title: "ACG Made a Pickle Shoe?", type: "Article", tags: "nike acg picklejus trail first look ryan utmb chamonix goatek zoomx", url: "9to5_article_acg_picklejus.html" },
+  { title: "New Balance SuperComp Elite v6 Review", type: "Shoe Review", tags: "new balance supercomp elite v6 road race day carbon", url: "9to5_shoes_new_balance_sc_elite_v6.html" },
+  { title: "Saucony Endorphin XC Review", type: "Shoe Review", tags: "saucony endorphin xc race day spike", url: "9to5_shoes_saucony_endorphin_xc.html" },
+  { title: "ASICS Blazeblast Review", type: "Shoe Review", tags: "asics blazeblast gravel road", url: "9to5_shoes_asics_blazeblast.html" },
+  { title: "HOKA Tecton X 4 Review", type: "Shoe Review", tags: "hoka tecton x 4 trail race day carbon peba technical ryan", url: "9to5_shoes_hoka_tecton_x_4.html" },
+  { title: "Dynafish Xiaonian Review", type: "Shoe Review", tags: "dynafish xiaonian dynasuper versatile trainer lightweight eric", url: "9to5_shoes_dynafish_xiaonian.html" },
+  { title: "ON Cloudboom Strike 2 Review", type: "Shoe Review", tags: "on cloudboom strike 2 race day super shoe marathon carbon helion hf cody eric blake", url: "9to5_shoes_on_cloudboom_strike_2.html" },
+  { title: "Mizuno Wave Rider 30 Review", type: "Shoe Review", tags: "mizuno wave rider 30 road daily trainer enerzy nxt wave plate", url: "9to5_shoes_mizuno_wave_rider_30.html" },
+  { title: "norda 055 Review", type: "Shoe Review", tags: "norda 055 trail all mountain arnitel tpee dyneema max cushion", url: "9to5_shoes_norda_055.html" },
+  { title: "HOKA Clifton Pro Review", type: "Shoe Review", tags: "hoka clifton pro daily trainer proglide scf eva rocker", url: "9to5_shoes_hoka_clifton_pro.html" },
+  { title: "New Balance SC Rebel Review", type: "Shoe Review", tags: "new balance sc rebel plated daily trainer energy arc infinion foam workout speed", url: "9to5_shoes_new_balance_sc_rebel.html" },
+  { title: "ASICS Novablast 6 Review", type: "Shoe Review", tags: "asics novablast 6 daily trainer ff turbo 2 road versatile", url: "9to5_shoes_asics_novablast6.html" },
+  { title: "Dera B01 Trail Running Belt Review", type: "Gear Review", tags: "dera b01 trail running belt hydrapak ultraflask dial fit no bounce", url: "9to5_gear_dera_b01.html" },
+  { title: "Suunto Spark Review", type: "Gear Review", tags: "suunto spark open ear wireless headphones bluetooth running audio", url: "9to5_gear_suunto_spark.html" },
+  { title: "Janji Revy Pack", type: "Gear Review", tags: "janji revy pack backpack fastpacking travel hydration laptop", url: "9to5_gear_janji_revy_pack.html" },
+  { title: "Puma Deviate Pure Nitro", type: "Shoe Review", tags: "puma deviate pure nitro peba pumagrip daily trainer uptempo", url: "9to5_shoes_puma_deviatepurenitro.html" },
+  { title: "Saucony Paramount Max", type: "Shoe Review", tags: "saucony paramount max incredirun max cushion easy recovery long run", url: "9to5_shoes_saucony_paramountmax.html" },
+  { title: "ASICS Gel Nimbus 28", type: "Shoe Review", tags: "asics road max cushion daily trainer", url: "9to5_shoes_asics_nimbus28.html" },
+  { title: "Rachel", type: "Reviewer", tags: "rachel rachel_lynn07 ultrarunner coach community builder gear reviewer women in ultrarunning", url: "reviewer-rachel.html" },
+  { title: "Ryan", type: "Reviewer", tags: "run fitzy run substack instagram trail gear reviewer", url: "9to5_about.html" },
+  { title: "Cody", type: "Reviewer", tags: "shoe in with cody youtube instagram reviewer", url: "9to5_about.html" },
+  { title: "Blake", type: "Reviewer", tags: "tfxc shoes youtube instagram reviewer", url: "9to5_about.html" },
+  { title: "Eric", type: "Reviewer", tags: "raddadbodtv youtube instagram reviewer", url: "9to5_about.html" }
+];
+
+function setupSiteSearch() {
+  const input = document.querySelector(".search-input");
+  const results = document.querySelector(".search-results");
+  if (!input || !results) return;
+
+  function render(query) {
+    const q = query.trim().toLowerCase();
+    if (!q) {
+      results.classList.remove("active");
+      results.innerHTML = "";
+      return;
+    }
+
+    const matches = searchIndex
+      .filter(item => `${item.title} ${item.type} ${item.tags}`.toLowerCase().includes(q))
+      .slice(0, 8);
+
+    results.classList.add("active");
+    results.innerHTML = matches.length
+      ? matches.map(item => `
+          <a class="search-result" href="${item.url}">
+            <span class="search-result-title">${item.title}</span>
+            <span class="search-result-meta">${item.type}</span>
+          </a>
+        `).join("")
+      : `<div class="search-empty">No results found.</div>`;
+  }
+
+  input.addEventListener("input", event => render(event.target.value));
+  document.addEventListener("click", event => {
+    if (!event.target.closest(".search-wrap")) results.classList.remove("active");
+  });
+}
+setupSiteSearch();
+</script>
+<script defer="" src="assets/site.js"></script></body>
+</html>
